@@ -1193,7 +1193,7 @@ function downloadPDF() {
 
     doc.setTextColor(0, 0, 0);
     doc.setFontSize(10);
-    doc.text(`Class: 3`, 10, y);
+    doc.text(`Class: 2`, 10, y);
     y += 5;
     doc.text(`Section: ${section}`, 10, y); // SECTION ADDED HERE
     y += 5;
