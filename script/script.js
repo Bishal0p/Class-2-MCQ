@@ -122,7 +122,7 @@ const students = [
     { name: "Shubham Shrestha", password: "jajarkot25", section: "Jajarkot" },
     { name: "Suyan Bashyal", password: "jajarkot26", section: "Jajarkot" },
     { name: "Utsab Ghimire", password: "jajarkot27", section: "Jajarkot" },
-    { name: "Khushi Sahi", password: "jajarkot28", section: "Jajarkot" }
+    { name: "Khusi Shahi", password: "jajarkot28", section: "Jajarkot" }
 ];
 
 // LOGIN
