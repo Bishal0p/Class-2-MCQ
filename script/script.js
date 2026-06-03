@@ -99,7 +99,7 @@ const students = [
     { name: "Aarohi Lama", password: "jajarkot2", section: "Jajarkot" },
     { name: "Aarushi Pandey", password: "jajarkot3", section: "Jajarkot" },
     { name: "Angella Dallakoti", password: "jajarkot4", section: "Jajarkot" },
-    { name: "Aprina Thapa", password: "jajarkot5", section: "Jajarkot" },
+    { name: "Aprina Thapa Magar", password: "jajarkot5", section: "Jajarkot" },
     { name: "Bibek Dahal", password: "jajarkot6", section: "Jajarkot" },
     { name: "Divyansh Kumar Nayak", password: "jajarkot7", section: "Jajarkot" },
     { name: "Himanshu Thakur", password: "jajarkot8", section: "Jajarkot" },
