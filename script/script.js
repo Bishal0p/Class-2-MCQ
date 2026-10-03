@@ -1,313 +1,393 @@
- const students = [
-     // ===== GULMI SECTION =====
-     { name: "Aagaman Dahal", password: "gulmi1", section: "Gulmi" },
-     { name: "Alina Gharti Magar", password: "gulmi2", section: "Gulmi" },
-     { name: "Anup Lama", password: "gulmi3", section: "Gulmi" },
-     { name: "Arik Yonhang", password: "gulmi4", section: "Gulmi" },
-     { name: "Asheem Chand", password: "gulmi5", section: "Gulmi" },
-     { name: "Dipesh Bastola", password: "gulmi6", section: "Gulmi" },
-     { name: "Hoisher Tamang", password: "gulmi7", section: "Gulmi" },
-     { name: "Jenisha Pun Magar", password: "gulmi8", section: "Gulmi" },
-     { name: "Kabishree Khadka", password: "gulmi9", section: "Gulmi" },
-     { name: "Kriyanshi Parajuli", password: "gulmi10", section: "Gulmi" },
-     { name: "Marvin Mukhiya", password: "gulmi11", section: "Gulmi" },
-     { name: "Miris Shrestha", password: "gulmi12", section: "Gulmi" },
-     { name: "Phurba Tamang", password: "gulmi13", section: "Gulmi" },
-     { name: "Reyansh Ghimire", password: "gulmi14", section: "Gulmi" },
-     { name: "Rubibung Rai", password: "gulmi15", section: "Gulmi" },
-     { name: "Saira Khanal", password: "gulmi16", section: "Gulmi" },
-     { name: "Samriddhi Mandal", password: "gulmi17", section: "Gulmi" },
-     { name: "Sandesh Syangtan", password: "gulmi18", section: "Gulmi" },
-     { name: "Sanjog Shrestha", password: "gulmi19", section: "Gulmi" },
-     { name: "Saujas Joshi", password: "gulmi20", section: "Gulmi" },
-     { name: "Seliphung Rai", password: "gulmi21", section: "Gulmi" },
-     { name: "Sijan Giri", password: "gulmi22", section: "Gulmi" },
-     { name: "Sumit Bajagain", password: "gulmi23", section: "Gulmi" },
-     { name: "Sunlight Singh Sunar", password: "gulmi24", section: "Gulmi" },
-     { name: "Suyong Ghale", password: "gulmi25", section: "Gulmi" },
-     { name: "Telly Gharti Magar", password: "gulmi26", section: "Gulmi" },
-     { name: "Utsav Giri", password: "gulmi27", section: "Gulmi" },
-     { name: "Yubik Shrestha", password: "gulmi28", section: "Gulmi" },
+const students = [
+    // ===== GULMI SECTION =====
+    { name: "Aagaman Dahal", password: "gulmi1", section: "Gulmi" },
+    { name: "Alina Gharti Magar", password: "gulmi2", section: "Gulmi" },
+    { name: "Anup Lama", password: "gulmi3", section: "Gulmi" },
+    { name: "Arik Yonhang", password: "gulmi4", section: "Gulmi" },
+    { name: "Asheem Chand", password: "gulmi5", section: "Gulmi" },
+    { name: "Dipesh Bastola", password: "gulmi6", section: "Gulmi" },
+    { name: "Hoisher Tamang", password: "gulmi7", section: "Gulmi" },
+    { name: "Jenisha Pun Magar", password: "gulmi8", section: "Gulmi" },
+    { name: "Kabishree Khadka", password: "gulmi9", section: "Gulmi" },
+    { name: "Kriyanshi Parajuli", password: "gulmi10", section: "Gulmi" },
+    { name: "Marvin Mukhiya", password: "gulmi11", section: "Gulmi" },
+    { name: "Miris Shrestha", password: "gulmi12", section: "Gulmi" },
+    { name: "Phurba Tamang", password: "gulmi13", section: "Gulmi" },
+    { name: "Reyansh Ghimire", password: "gulmi14", section: "Gulmi" },
+    { name: "Rubibung Rai", password: "gulmi15", section: "Gulmi" },
+    { name: "Saira Khanal", password: "gulmi16", section: "Gulmi" },
+    { name: "Samriddhi Mandal", password: "gulmi17", section: "Gulmi" },
+    { name: "Sandesh Syangtan", password: "gulmi18", section: "Gulmi" },
+    { name: "Sanjog Shrestha", password: "gulmi19", section: "Gulmi" },
+    { name: "Saujas Joshi", password: "gulmi20", section: "Gulmi" },
+    { name: "Seliphung Rai", password: "gulmi21", section: "Gulmi" },
+    { name: "Sijan Giri", password: "gulmi22", section: "Gulmi" },
+    { name: "Sumit Bajagain", password: "gulmi23", section: "Gulmi" },
+    { name: "Sunlight Singh Sunar", password: "gulmi24", section: "Gulmi" },
+    { name: "Suyong Ghale", password: "gulmi25", section: "Gulmi" },
+    { name: "Telly Gharti Magar", password: "gulmi26", section: "Gulmi" },
+    { name: "Utsav Giri", password: "gulmi27", section: "Gulmi" },
+    { name: "Yubik Shrestha", password: "gulmi28", section: "Gulmi" },
 
-     // ===== HUMLA SECTION =====
+    // ===== HUMLA SECTION =====
 
+    { name: "Aarav Ghimire", password: "humla1", section: "Humla" },
+    { name: "Aarav Lama", password: "humla2", section: "Humla" },
+    { name: "Aayush Ghimire", password: "humla3", section: "Humla" },
+    { name: "Abhiraj Jaiswal", password: "humla4", section: "Humla" },
+    { name: "Alish Ghimire", password: "humla5", section: "Humla" },
+    { name: "Aryan Kumar Shah", password: "humla6", section: "Humla" },
+    { name: "Bhabisha Ghimire", password: "humla7", section: "Humla" },
+    { name: "Bidit Rimal", password: "humla8", section: "Humla" },
+    { name: "Gahan Dangol", password: "humla9", section: "Humla" },
+    { name: "Gaurab Nath", password: "humla10", section: "Humla" },
+    { name: "Krijal Bishwokarma", password: "humla11", section: "Humla" },
+    { name: "Kristina Bharati", password: "humla12", section: "Humla" },
+    { name: "Prabikshya Thapa Magar", password: "humla13", section: "Humla" },
+    { name: "Prayash Timalsina", password: "humla14", section: "Humla" },
+    { name: "Prince Chaudhary", password: "humla15", section: "Humla" },
+    { name: "Pushpanjali Magar", password: "humla16", section: "Humla" },
+    { name: "Reedam Niraula", password: "humla17", section: "Humla" },
+    { name: "Ritesh Nepali", password: "humla18", section: "Humla" },
+    { name: "Sahas Gurung", password: "humla19", section: "Humla" },
+    { name: "Sambhav Sanjel", password: "humla20", section: "Humla" },
+    { name: "Samriddhi Rai", password: "humla21", section: "Humla" },
+    { name: "Sreesha Kc", password: "humla22", section: "Humla" },
+    { name: "Smarika Thami", password: "humla23", section: "Humla" },
+    { name: "Subarna Neupane", password: "humla24", section: "Humla" },
+    { name: "Suhana Bishwokarma", password: "humla25", section: "Humla" },
+    { name: "Susan Shrestha", password: "humla26", section: "Humla" },
+    { name: "Yunsika Paija", password: "humla27", section: "Humla" },
+    { name: "Yusen Magar", password: "humla28", section: "Humla" },
 
-     { name: "Aarav Ghimire", password: "humla1", section: "Humla" },
-     { name: "Aarav Lama", password: "humla2", section: "Humla" },
-     { name: "Aayush Ghimire", password: "humla3", section: "Humla" },
-     { name: "Abhiraj Jaiswal", password: "humla4", section: "Humla" },
-     { name: "Alish Ghimire", password: "humla5", section: "Humla" },
-     { name: "Aryan Kumar Shah", password: "humla6", section: "Humla" },
-     { name: "Bhabisha Ghimire", password: "humla7", section: "Humla" },
-     { name: "Bidit Rimal", password: "humla8", section: "Humla" },
-     { name: "Gahan Dangol", password: "humla9", section: "Humla" },
-     { name: "Gaurab Nath", password: "humla10", section: "Humla" },
-     { name: "Krijal Bishwokarma", password: "humla11", section: "Humla" },
-     { name: "Kristina Bharati", password: "humla12", section: "Humla" },
-     { name: "Prabikshya Thapa Magar", password: "humla13", section: "Humla" },
-     { name: "Prayash Timalsina", password: "humla14", section: "Humla" },
-     { name: "Prince Chaudhary", password: "humla15", section: "Humla" },
-     { name: "Pushpanjali Magar", password: "humla16", section: "Humla" },
-     { name: "Reedam Niraula", password: "humla17", section: "Humla" },
-     { name: "Ritesh Nepali", password: "humla18", section: "Humla" },
-     { name: "Sahas Gurung", password: "humla19", section: "Humla" },
-     { name: "Sambhav Sanjel", password: "humla20", section: "Humla" },
-     { name: "Samriddhi Rai", password: "humla21", section: "Humla" },
-     { name: "Sreesha Kc", password: "humla22", section: "Humla" },
-     { name: "Smarika Thami", password: "humla23", section: "Humla" },
-     { name: "Subarna Neupane", password: "humla24", section: "Humla" },
-     { name: "Suhana Bishwokarma", password: "humla25", section: "Humla" },
-     { name: "Susan Shrestha", password: "humla26", section: "Humla" },
-     { name: "Yunsika Paija", password: "humla27", section: "Humla" },
-     { name: "Yusen Magar", password: "humla28", section: "Humla" },
+    // ===== ILLAM SECTION =====
 
-     // ===== ILLAM SECTION =====
+    { name: "Aahan Yadav", password: "illam1", section: "Illam" },
+    { name: "Aakriti Shah", password: "illam2", section: "Illam" },
+    { name: "Aarjit Ghimire", password: "illam3", section: "Illam" },
+    { name: "Aarush Sanjel", password: "illam4", section: "Illam" },
+    { name: "Aayan Ansari", password: "illam5", section: "Illam" },
+    { name: "Adhyan Bhulun", password: "illam6", section: "Illam" },
+    { name: "Adrim Grurung", password: "illam7", section: "Illam" },
+    { name: "Amrit Chaudhary", password: "illam8", section: "Illam" },
+    { name: "Anjan Magar", password: "illam9", section: "Illam" },
+    { name: "Ashim Achrya", password: "illam10", section: "Illam" },
+    { name: "Brinshu Ghimire", password: "illam11", section: "Illam" },
+    { name: "Dibyank Chaudhary", password: "illam12", section: "Illam" },
+    { name: "Drishtanta Dahal", password: "illam13", section: "Illam" },
+    { name: "Eliyanah Thapa", password: "illam14", section: "Illam" },
+    { name: "Jaanvi Mahat", password: "illam15", section: "Illam" },
+    { name: "Kripa Subedi", password: "illam16", section: "Illam" },
+    { name: "Krisha Gupta", password: "illam17", section: "Illam" },
+    { name: "Mingsohang Limbu", password: "illam18", section: "Illam" },
+    { name: "Nisan Paija", password: "illam19", section: "Illam" },
+    { name: "Rabisan Shrestha", password: "illam20", section: "Illam" },
+    { name: "Riyansh Budha Magar", password: "illam21", section: "Illam" },
+    { name: "Roman Adhikari", password: "illam22", section: "Illam" },
+    { name: "Shreeyan Bista", password: "illam23", section: "Illam" },
+    { name: "Suaani Lama", password: "illam24", section: "Illam" },
+    { name: "Sumit Pudasainee", password: "illam25", section: "Illam" },
+    { name: "Symon Negi", password: "illam26", section: "Illam" },
+    { name: "Udinsh Thapa Magar", password: "illam27", section: "Illam" },
+    { name: "Uzzen Rai", password: "illam28", section: "Illam" },
 
-     { name: "Aahan Yadav", password: "illam1", section: "Illam" },
-     { name: "Aakriti Shah", password: "illam2", section: "Illam" },
-     { name: "Aarjit Ghimire", password: "illam3", section: "Illam" },
-     { name: "Aarush Sanjel", password: "illam4", section: "Illam" },
-     { name: "Aayan Ansari", password: "illam5", section: "Illam" },
-     { name: "Adhyan Bhulun", password: "illam6", section: "Illam" },
-     { name: "Adrim Grurung", password: "illam7", section: "Illam" },
-     { name: "Amrit Chaudhary", password: "illam8", section: "Illam" },
-     { name: "Anjan Magar", password: "illam9", section: "Illam" },
-     { name: "Ashim Achrya", password: "illam10", section: "Illam" },
-     { name: "Brinshu Ghimire", password: "illam11", section: "Illam" },
-     { name: "Dibyank Chaudhary", password: "illam12", section: "Illam" },
-     { name: "Drishtanta Dahal", password: "illam13", section: "Illam" },
-     { name: "Eliyanah Thapa", password: "illam14", section: "Illam" },
-     { name: "Jaanvi Mahat", password: "illam15", section: "Illam" },
-     { name: "Kripa Subedi", password: "illam16", section: "Illam" },
-     { name: "Krisha Gupta", password: "illam17", section: "Illam" },
-     { name: "Mingsohang Limbu", password: "illam18", section: "Illam" },
-     { name: "Nisan Paija", password: "illam19", section: "Illam" },
-     { name: "Rabisan Shrestha", password: "illam20", section: "Illam" },
-     { name: "Riyansh Budha Magar", password: "illam21", section: "Illam" },
-     { name: "Roman Adhikari", password: "illam22", section: "Illam" },
-     { name: "Shreeyan Bista", password: "illam23", section: "Illam" },
-     { name: "Suaani Lama", password: "illam24", section: "Illam" },
-     { name: "Sumit Pudasainee", password: "illam25", section: "Illam" },
-     { name: "Symon Negi", password: "illam26", section: "Illam" },
-     { name: "Udinsh Thapa Magar", password: "illam27", section: "Illam" },
-     { name: "Uzzen Rai", password: "illam28", section: "Illam" },
+    // ===== JAJARAKOT SECTION =====
 
-     // ===== JAJARAKOT SECTION =====
-
-     { name: "Aakankshya Kalikoti", password: "jajarkot1", section: "Jajarkot" },
-     { name: "Aarohi Lama", password: "jajarkot2", section: "Jajarkot" },
-     { name: "Aarushi Pandey", password: "jajarkot3", section: "Jajarkot" },
-     { name: "Angella Dallakoti", password: "jajarkot4", section: "Jajarkot" },
-     { name: "Aprina Thapa Magar", password: "jajarkot5", section: "Jajarkot" },
-     { name: "Bibek Dahal", password: "jajarkot6", section: "Jajarkot" },
-     { name: "Divyansh Kumar Nayak", password: "jajarkot7", section: "Jajarkot" },
-     { name: "Himanshu Thakur", password: "jajarkot8", section: "Jajarkot" },
-     { name: "Ira Achrya", password: "jajarkot9", section: "Jajarkot" },
-     { name: "Ishmak Paudel", password: "jajarkot10", section: "Jajarkot" },
-     { name: "Jason Shrestha", password: "jajarkot11", section: "Jajarkot" },
-     { name: "Kosish Sapkota", password: "jajarkot12", section: "Jajarkot" },
-     { name: "Krish Shrestha", password: "jajarkot13", section: "Jajarkot" },
-     { name: "Mayank Rai", password: "jajarkot14", section: "Jajarkot" },
-     { name: "Pravash Khadka", password: "jajarkot15", section: "Jajarkot" },
-     { name: "Rajiv Shrestha", password: "jajarkot16", section: "Jajarkot" },
-     { name: "Renisha Bhandari", password: "jajarkot17", section: "Jajarkot" },
-     { name: "Rihana Diyali", password: "jajarkot18", section: "Jajarkot" },
-     { name: "Roman Magar", password: "jajarkot19", section: "Jajarkot" },
-     { name: "Samarpan Moktan", password: "jajarkot20", section: "Jajarkot" },
-     { name: "Samrat Shrestha", password: "jajarkot21", section: "Jajarkot" },
-     { name: "Selina Sunuwar", password: "jajarkot22", section: "Jajarkot" },
-     { name: "Shivam Kumar Shah", password: "jajarkot23", section: "Jajarkot" },
-     { name: "Shreedev Khadka", password: "jajarkot24", section: "Jajarkot" },
-     { name: "Shubham Shrestha", password: "jajarkot25", section: "Jajarkot" },
-     { name: "Suyan Bashyal", password: "jajarkot26", section: "Jajarkot" },
-     { name: "Utsab Ghimire", password: "jajarkot27", section: "Jajarkot" },
-     { name: "Khusi Shahi", password: "jajarkot28", section: "Jajarkot" }
- ];
- // LOGIN
- function login() {
-     let u = document.getElementById("username").value.trim().toLowerCase();
-     let p = document.getElementById("password").value;
-
-     if (!u || !p) {
-         alert("Please fill all fields");
-         return;
-     }
-
-     let valid = students.find(
-         s => s.name.toLowerCase() === u && s.password === p
-     );
-
-     if (valid) {
-         localStorage.setItem("student", valid.name);
-         localStorage.setItem("studentSection", valid.section); // Store section
-         window.location.href = "home.html";
-     } else {
-         alert("Invalid login ❌");
-     }
- }
-
- // ---------------- FIXED START TIME ----------------
- const examStart = new Date("2026-05-13T18:45:00+05:45");
-
- // CHECK START
- function checkStart() {
-     let now = new Date();
-
-     if (now < examStart) {
-         alert("Exam starts at 6:45 PM (NPT). Please wait.");
-         return false;
-     }
-     return true;
- }
-
- // ---------------- VOICE ALERT FUNCTION ----------------
- function speakMessage(message) {
-     try {
-         // Stop any ongoing speech
-         window.speechSynthesis.cancel();
-
-         // Create new speech utterance
-         const utterance = new SpeechSynthesisUtterance(message);
-         utterance.lang = 'en-US';
-         utterance.rate = 0.9;
-         utterance.pitch = 1;
-         utterance.volume = 1;
-
-         // Speak the message
-         window.speechSynthesis.speak(utterance);
-         console.log(`🔊 Voice Alert: ${message}`);
-     } catch (e) {
-         console.log("Speech synthesis not supported");
-     }
- }
-
- // ---------------- RANDOM QUESTIONS ----------------
- function getRandom(arr, n) {
-     return arr.sort(() => 0.5 - Math.random()).slice(0, n);
- }
-
- // ---------------- EXAM INIT ----------------
- let selected = [];
- let answers = {};
- let time = 1200;
- let voiceAlertTriggered5Min = false;
- let voiceAlertTriggered1Min = false;
- let examStartedVoiceTriggered = false;
+    { name: "Aakankshya Kalikoti", password: "jajarkot1", section: "Jajarkot" },
+    { name: "Aarohi Lama", password: "jajarkot2", section: "Jajarkot" },
+    { name: "Aarushi Pandey", password: "jajarkot3", section: "Jajarkot" },
+    { name: "Angella Dallakoti", password: "jajarkot4", section: "Jajarkot" },
+    { name: "Aprina Thapa Magar", password: "jajarkot5", section: "Jajarkot" },
+    { name: "Bibek Dahal", password: "jajarkot6", section: "Jajarkot" },
+    { name: "Divyansh Kumar Nayak", password: "jajarkot7", section: "Jajarkot" },
+    { name: "Himanshu Thakur", password: "jajarkot8", section: "Jajarkot" },
+    { name: "Ira Achrya", password: "jajarkot9", section: "Jajarkot" },
+    { name: "Ishmak Paudel", password: "jajarkot10", section: "Jajarkot" },
+    { name: "Jason Shrestha", password: "jajarkot11", section: "Jajarkot" },
+    { name: "Kosish Sapkota", password: "jajarkot12", section: "Jajarkot" },
+    { name: "Krish Shrestha", password: "jajarkot13", section: "Jajarkot" },
+    { name: "Mayank Rai", password: "jajarkot14", section: "Jajarkot" },
+    { name: "Pravash Khadka", password: "jajarkot15", section: "Jajarkot" },
+    { name: "Rajiv Shrestha", password: "jajarkot16", section: "Jajarkot" },
+    { name: "Renisha Bhandari", password: "jajarkot17", section: "Jajarkot" },
+    { name: "Rihana Diyali", password: "jajarkot18", section: "Jajarkot" },
+    { name: "Roman Magar", password: "jajarkot19", section: "Jajarkot" },
+    { name: "Samarpan Moktan", password: "jajarkot20", section: "Jajarkot" },
+    { name: "Samrat Shrestha", password: "jajarkot21", section: "Jajarkot" },
+    { name: "Selina Sunuwar", password: "jajarkot22", section: "Jajarkot" },
+    { name: "Shivam Kumar Shah", password: "jajarkot23", section: "Jajarkot" },
+    { name: "Shreedev Khadka", password: "jajarkot24", section: "Jajarkot" },
+    { name: "Shubham Shrestha", password: "jajarkot25", section: "Jajarkot" },
+    { name: "Suyan Bashyal", password: "jajarkot26", section: "Jajarkot" },
+    { name: "Utsab Ghimire", password: "jajarkot27", section: "Jajarkot" },
+    { name: "Khusi Shahi", password: "jajarkot28", section: "Jajarkot" }
+];
 
 
- function initExam() {
-     if (!checkStart()) return;
+// LOGIN
+function login() {
+    let u = document.getElementById("username").value.trim().toLowerCase();
+    let p = document.getElementById("password").value;
 
-     selected = allQuestions;
+    if (!u || !p) {
+        alert("Please fill all fields");
+        return;
+    }
 
-     let qDiv = document.getElementById("questions");
-     let nav = document.getElementById("nav");
+    let valid = students.find(
+        s => s.name.toLowerCase() === u && s.password === p
+    );
 
-     qDiv.innerHTML = "";
-     nav.innerHTML = "";
+    if (valid) {
+        localStorage.setItem("student", valid.name);
+        localStorage.setItem("studentSection", valid.section);
+        window.location.href = "home.html";
+    } else {
+        alert("Invalid login ❌");
+    }
+}
 
-     selected.forEach((q, i) => {
-         let questionBox = document.createElement("div");
-         questionBox.id = "q" + (i + 1);
-         questionBox.className = "q-box";
 
-         let questionText = document.createElement("p");
-         questionText.innerText = (i + 1) + ". " + q.question;
-         questionBox.appendChild(questionText);
+// ---------------- FIXED START TIME ----------------
+const examStart = new Date("2026-05-13T18:45:00+05:45");
 
-         if (q.image) {
-             let img = document.createElement("img");
-             img.src = q.image;
-             img.style.maxWidth = "600px";
-             img.style.maxHeight = "350px";
-             img.style.display = "block";
-             img.style.margin = "15px auto";
-             questionBox.appendChild(img);
-         }
 
-         if (q.images) {
-             q.images.forEach(imagePath => {
-                 let img = document.createElement("img");
-                 img.src = imagePath;
-                 img.style.maxWidth = "600px";
-                 img.style.maxHeight = "350px";
-                 img.style.display = "block";
-                 img.style.margin = "15px auto";
-                 questionBox.appendChild(img);
-             });
-         }
+// CHECK START
+function checkStart() {
+    let now = new Date();
 
-         q.options.forEach((opt, optionIndex) => {
-             let label = document.createElement("label");
-             label.style.display = "block";
-             label.style.margin = "12px 0";
+    if (now < examStart) {
+        alert("Exam starts at 6:45 PM (NPT). Please wait.");
+        return false;
+    }
 
-             let radio = document.createElement("input");
-             radio.type = "radio";
-             radio.name = "q" + i;
+    return true;
+}
 
-             if (typeof opt === "string") {
-                 radio.value = opt;
-                 radio.onchange = () => saveAns(i, opt);
-                 label.appendChild(radio);
-                 label.appendChild(document.createTextNode(" " + opt));
-             } else {
-                 radio.value = opt.text;
-                 radio.onchange = () => saveAns(i, opt.text);
-                 label.appendChild(radio);
 
-                 if (opt.text) {
-                     label.appendChild(document.createTextNode(" " + opt.text));
-                 }
+// ---------------- VOICE ALERT FUNCTION ----------------
+function speakMessage(message) {
+    try {
+        window.speechSynthesis.cancel();
 
-                 if (opt.image) {
-                     let img = document.createElement("img");
-                     img.src = opt.image;
-                     img.style.maxWidth = "300px";
-                     img.style.maxHeight = "200px";
-                     img.style.display = "block";
-                     img.style.margin = "8px 0 8px 25px";
-                     label.appendChild(img);
-                 }
-             }
+        const utterance = new SpeechSynthesisUtterance(message);
 
-             questionBox.appendChild(label);
-         });
+        utterance.lang = 'en-US';
+        utterance.rate = 0.9;
+        utterance.pitch = 1;
+        utterance.volume = 1;
 
-         qDiv.appendChild(questionBox);
+        window.speechSynthesis.speak(utterance);
 
-         let btn = document.createElement("button");
-         btn.innerText = i + 1;
-         btn.className = "q-btn";
+        console.log(`🔊 Voice Alert: ${message}`);
 
-         btn.onclick = () => {
-             document.getElementById("q" + (i + 1))
-                 .scrollIntoView({ behavior: "smooth" });
-         };
+    } catch (e) {
+        console.log("Speech synthesis not supported");
+    }
+}
 
-         nav.appendChild(btn);
-     });
 
-     // 🔥 ADD CAMERA MONITOR WITH EYE TRACKING & SOUND
-     addCameraMonitorWithSound();
+// ---------------- RANDOM QUESTIONS ----------------
+function getRandom(arr, n) {
+    return arr.sort(() => 0.5 - Math.random()).slice(0, n);
+}
 
-     startTimer();
 
-     // 🔥 VOICE: EXAM STARTED
-     if (!examStartedVoiceTriggered) {
-         setTimeout(() => {
-             speakMessage("Exam started. Good luck! You have 20 minutes to complete your exam.");
-             examStartedVoiceTriggered = true;
-         }, 1000);
-     }
- }
+// ---------------- EXAM INIT ----------------
+let selected = [];
+let answers = {};
+let time = 1200;
 
- // Camera monitoring with eye tracking and sound alerts (No external API)
- function addCameraMonitorWithSound() {
-     // Create camera container with enhanced styling
-     const cameraContainer = document.createElement("div");
-     cameraContainer.id = "camera-monitor";
-     cameraContainer.style.cssText = `
+let voiceAlertTriggered5Min = false;
+let voiceAlertTriggered1Min = false;
+let examStartedVoiceTriggered = false;
+
+
+function initExam() {
+
+    if (!checkStart()) return;
+
+    selected = allQuestions;
+
+    let qDiv = document.getElementById("questions");
+    let nav = document.getElementById("nav");
+
+    qDiv.innerHTML = "";
+    nav.innerHTML = "";
+
+    selected.forEach((q, i) => {
+
+        let questionBox = document.createElement("div");
+
+        questionBox.id = "q" + (i + 1);
+        questionBox.className = "q-box";
+
+
+        let questionText = document.createElement("p");
+
+        questionText.innerText =
+            (i + 1) + ". " + q.question;
+
+        questionBox.appendChild(questionText);
+
+
+        if (q.image) {
+
+            let img = document.createElement("img");
+
+            img.src = q.image;
+
+            img.style.maxWidth = "600px";
+            img.style.maxHeight = "350px";
+            img.style.display = "block";
+            img.style.margin = "15px auto";
+
+            questionBox.appendChild(img);
+        }
+
+
+        if (q.images) {
+
+            q.images.forEach(imagePath => {
+
+                let img = document.createElement("img");
+
+                img.src = imagePath;
+
+                img.style.maxWidth = "600px";
+                img.style.maxHeight = "350px";
+                img.style.display = "block";
+                img.style.margin = "15px auto";
+
+                questionBox.appendChild(img);
+            });
+        }
+
+
+        q.options.forEach((opt, optionIndex) => {
+
+            let label = document.createElement("label");
+
+            label.style.display = "block";
+            label.style.margin = "12px 0";
+
+
+            let radio = document.createElement("input");
+
+            radio.type = "radio";
+            radio.name = "q" + i;
+
+
+            if (typeof opt === "string") {
+
+                radio.value = opt;
+
+                radio.onchange = () =>
+                    saveAns(i, opt);
+
+                label.appendChild(radio);
+
+                label.appendChild(
+                    document.createTextNode(" " + opt)
+                );
+
+            } else {
+
+                radio.value = opt.text;
+
+                radio.onchange = () =>
+                    saveAns(i, opt.text);
+
+                label.appendChild(radio);
+
+
+                if (opt.text) {
+
+                    label.appendChild(
+                        document.createTextNode(
+                            " " + opt.text
+                        )
+                    );
+                }
+
+
+                if (opt.image) {
+
+                    let img =
+                        document.createElement("img");
+
+                    img.src = opt.image;
+
+                    img.style.maxWidth = "300px";
+                    img.style.maxHeight = "200px";
+                    img.style.display = "block";
+                    img.style.margin = "8px 0 8px 25px";
+
+                    label.appendChild(img);
+                }
+            }
+
+
+            questionBox.appendChild(label);
+        });
+
+
+        qDiv.appendChild(questionBox);
+
+
+        let btn = document.createElement("button");
+
+        btn.innerText = i + 1;
+        btn.className = "q-btn";
+
+
+        btn.onclick = () => {
+
+            document.getElementById(
+                "q" + (i + 1)
+            ).scrollIntoView({
+                behavior: "smooth"
+            });
+        };
+
+
+        nav.appendChild(btn);
+
+    });
+
+
+    addCameraMonitorWithSound();
+
+    startTimer();
+
+
+    // 🔥 VOICE: EXAM STARTED
+    if (!examStartedVoiceTriggered) {
+
+        setTimeout(() => {
+
+            speakMessage(
+                "Exam started. Good luck! You have 20 minutes to complete your exam."
+            );
+
+            examStartedVoiceTriggered = true;
+
+        }, 1000);
+    }
+}
+
+
+// Camera monitoring with eye tracking and sound alerts
+// ============================================================
+
+function addCameraMonitorWithSound() {
+
+    const cameraContainer =
+        document.createElement("div");
+
+    cameraContainer.id = "camera-monitor";
+
+    cameraContainer.style.cssText = `
     position: fixed;
     bottom: 20px;
     right: 20px;
@@ -323,9 +403,11 @@
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   `;
 
-     // Create header bar
-     const headerBar = document.createElement("div");
-     headerBar.style.cssText = `
+
+    const headerBar =
+        document.createElement("div");
+
+    headerBar.style.cssText = `
     position: absolute;
     top: 0;
     left: 0;
@@ -342,9 +424,11 @@
     border-bottom: 1px solid rgba(255,255,255,0.2);
   `;
 
-     // Title section
-     const titleSection = document.createElement("div");
-     titleSection.style.cssText = `
+
+    const titleSection =
+        document.createElement("div");
+
+    titleSection.style.cssText = `
     display: flex;
     align-items: center;
     gap: 8px;
@@ -355,26 +439,36 @@
     text-shadow: 0 1px 2px rgba(0,0,0,0.3);
   `;
 
-     // Camera icon
-     const cameraIcon = document.createElement("span");
-     cameraIcon.innerHTML = "📹";
-     cameraIcon.style.cssText = `
+
+    const cameraIcon =
+        document.createElement("span");
+
+    cameraIcon.innerHTML = "📹";
+
+    cameraIcon.style.cssText = `
     font-size: 14px;
     filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
   `;
 
-     const titleText = document.createElement("span");
-     titleText.innerText = "EYE MONITORING ACTIVE";
-     titleText.style.cssText = `
-    letter-spacing: 1px;
-  `;
 
-     titleSection.appendChild(cameraIcon);
-     titleSection.appendChild(titleText);
+    const titleText =
+        document.createElement("span");
 
-     // Warning indicator
-     const warningIndicator = document.createElement("div");
-     warningIndicator.style.cssText = `
+    titleText.innerText =
+        "EYE MONITORING ACTIVE";
+
+    titleText.style.cssText =
+        `letter-spacing: 1px;`;
+
+
+    titleSection.appendChild(cameraIcon);
+    titleSection.appendChild(titleText);
+
+
+    const warningIndicator =
+        document.createElement("div");
+
+    warningIndicator.style.cssText = `
     background: rgba(255, 193, 7, 0.9);
     color: #856404;
     padding: 2px 8px;
@@ -385,22 +479,32 @@
     align-items: center;
     gap: 4px;
   `;
-     warningIndicator.innerHTML = "⚠️ WARNING";
 
-     // Control buttons container
-     const buttonsContainer = document.createElement("div");
-     buttonsContainer.style.cssText = `
+    warningIndicator.innerHTML =
+        "⚠️ WARNING";
+
+
+    const buttonsContainer =
+        document.createElement("div");
+
+    buttonsContainer.style.cssText = `
     display: flex;
     gap: 8px;
     align-items: center;
   `;
 
-     buttonsContainer.appendChild(warningIndicator);
 
-     // Minimize button
-     const minimizeBtn = document.createElement("button");
-     minimizeBtn.innerHTML = "−";
-     minimizeBtn.style.cssText = `
+    buttonsContainer.appendChild(
+        warningIndicator
+    );
+
+
+    const minimizeBtn =
+        document.createElement("button");
+
+    minimizeBtn.innerHTML = "−";
+
+    minimizeBtn.style.cssText = `
     background: rgba(255,255,255,0.2);
     color: white;
     border: none;
@@ -416,19 +520,34 @@
     justify-content: center;
     font-family: monospace;
   `;
-     minimizeBtn.onmouseover = () => {
-         minimizeBtn.style.background = "rgba(255,255,255,0.4)";
-         minimizeBtn.style.transform = "scale(1.1)";
-     };
-     minimizeBtn.onmouseout = () => {
-         minimizeBtn.style.background = "rgba(255,255,255,0.2)";
-         minimizeBtn.style.transform = "scale(1)";
-     };
 
-     // Close button
-     const closeBtn = document.createElement("button");
-     closeBtn.innerHTML = "✕";
-     closeBtn.style.cssText = `
+
+    minimizeBtn.onmouseover = () => {
+
+        minimizeBtn.style.background =
+            "rgba(255,255,255,0.4)";
+
+        minimizeBtn.style.transform =
+            "scale(1.1)";
+    };
+
+
+    minimizeBtn.onmouseout = () => {
+
+        minimizeBtn.style.background =
+            "rgba(255,255,255,0.2)";
+
+        minimizeBtn.style.transform =
+            "scale(1)";
+    };
+
+
+    const closeBtn =
+        document.createElement("button");
+
+    closeBtn.innerHTML = "✕";
+
+    closeBtn.style.cssText = `
     background: rgba(220, 53, 69, 0.8);
     color: white;
     border: none;
@@ -443,23 +562,39 @@
     align-items: center;
     justify-content: center;
   `;
-     closeBtn.onmouseover = () => {
-         closeBtn.style.background = "rgba(220, 53, 69, 1)";
-         closeBtn.style.transform = "scale(1.1)";
-     };
-     closeBtn.onmouseout = () => {
-         closeBtn.style.background = "rgba(220, 53, 69, 0.8)";
-         closeBtn.style.transform = "scale(1)";
-     };
 
-     buttonsContainer.appendChild(minimizeBtn);
-     buttonsContainer.appendChild(closeBtn);
-     headerBar.appendChild(titleSection);
-     headerBar.appendChild(buttonsContainer);
 
-     // Video container
-     const videoWrapper = document.createElement("div");
-     videoWrapper.style.cssText = `
+    closeBtn.onmouseover = () => {
+
+        closeBtn.style.background =
+            "rgba(220, 53, 69, 1)";
+
+        closeBtn.style.transform =
+            "scale(1.1)";
+    };
+
+
+    closeBtn.onmouseout = () => {
+
+        closeBtn.style.background =
+            "rgba(220, 53, 69, 0.8)";
+
+        closeBtn.style.transform =
+            "scale(1)";
+    };
+
+
+    buttonsContainer.appendChild(minimizeBtn);
+    buttonsContainer.appendChild(closeBtn);
+
+    headerBar.appendChild(titleSection);
+    headerBar.appendChild(buttonsContainer);
+
+
+    const videoWrapper =
+        document.createElement("div");
+
+    videoWrapper.style.cssText = `
     position: absolute;
     top: 35px;
     left: 0;
@@ -469,21 +604,27 @@
     background: #000;
   `;
 
-     // Create video element
-     const video = document.createElement("video");
-     video.id = "exam-video";
-     video.style.cssText = `
+
+    const video =
+        document.createElement("video");
+
+    video.id = "exam-video";
+
+    video.style.cssText = `
     width: 100%;
     height: 100%;
     object-fit: cover;
     transform: scaleX(-1);
   `;
-     video.autoplay = true;
-     video.playsInline = true;
 
-     // Canvas for motion detection
-     const canvas = document.createElement("canvas");
-     canvas.style.cssText = `
+    video.autoplay = true;
+    video.playsInline = true;
+
+
+    const canvas =
+        document.createElement("canvas");
+
+    canvas.style.cssText = `
     position: absolute;
     top: 0;
     left: 0;
@@ -492,9 +633,11 @@
     pointer-events: none;
   `;
 
-     // Recording indicator
-     const recordingIndicator = document.createElement("div");
-     recordingIndicator.style.cssText = `
+
+    const recordingIndicator =
+        document.createElement("div");
+
+    recordingIndicator.style.cssText = `
     position: absolute;
     top: 45px;
     left: 12px;
@@ -513,8 +656,11 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
   `;
 
-     const greenDot = document.createElement("div");
-     greenDot.style.cssText = `
+
+    const greenDot =
+        document.createElement("div");
+
+    greenDot.style.cssText = `
     width: 8px;
     height: 8px;
     background: #4caf50;
@@ -522,22 +668,32 @@
     animation: pulse 1.5s infinite;
   `;
 
-     const recordingText = document.createElement("span");
-     recordingText.innerText = "TRACKING";
 
-     recordingIndicator.appendChild(greenDot);
-     recordingIndicator.appendChild(recordingText);
+    const recordingText =
+        document.createElement("span");
 
-     videoWrapper.appendChild(video);
-     videoWrapper.appendChild(canvas);
-     cameraContainer.appendChild(headerBar);
-     cameraContainer.appendChild(videoWrapper);
-     cameraContainer.appendChild(recordingIndicator);
-     document.body.appendChild(cameraContainer);
+    recordingText.innerText =
+        "TRACKING";
 
-     // Add animations
-     const style = document.createElement('style');
-     style.textContent = `
+
+    recordingIndicator.appendChild(greenDot);
+    recordingIndicator.appendChild(recordingText);
+
+
+    videoWrapper.appendChild(video);
+    videoWrapper.appendChild(canvas);
+
+    cameraContainer.appendChild(headerBar);
+    cameraContainer.appendChild(videoWrapper);
+    cameraContainer.appendChild(recordingIndicator);
+
+    document.body.appendChild(cameraContainer);
+
+
+    const style =
+        document.createElement('style');
+
+    style.textContent = `
     @keyframes pulse {
       0% {
         opacity: 1;
@@ -552,116 +708,244 @@
         transform: scale(1);
       }
     }
+
     @keyframes shake {
       0%, 100% { transform: translateX(0); }
       25% { transform: translateX(-5px); }
       75% { transform: translateX(5px); }
     }
+
     @keyframes warningPulse {
       0% { opacity: 1; transform: scale(1); }
       50% { opacity: 0.7; transform: scale(1.05); }
       100% { opacity: 1; transform: scale(1); }
     }
+
     @keyframes soundWave {
-      0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
-      70% { box-shadow: 0 0 0 10px rgba(255, 0, 0, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+      0% {
+        box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+      }
+
+      70% {
+        box-shadow: 0 0 0 10px rgba(255, 0, 0, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+      }
     }
   `;
-     document.head.appendChild(style);
 
-     // Function to play warning sound (NO EXTERNAL API - pure JavaScript)
-     function playWarningSound() {
-         try {
-             // Method 1: Using Web Audio API for beep sound
-             const audioCtx = new(window.AudioContext || window.webkitAudioContext)();
-             const oscillator = audioCtx.createOscillator();
-             const gainNode = audioCtx.createGain();
+    document.head.appendChild(style);
 
-             oscillator.connect(gainNode);
-             gainNode.connect(audioCtx.destination);
 
-             oscillator.type = 'sine';
-             oscillator.frequency.value = 880; // 880 Hz beep
-             gainNode.gain.value = 0.3;
+    function playWarningSound() {
 
-             oscillator.start();
-             gainNode.gain.exponentialRampToValueAtTime(0.00001, audioCtx.currentTime + 0.5);
-             oscillator.stop(audioCtx.currentTime + 0.5);
+        try {
 
-             // Resume audio context if suspended (required by browsers)
-             if (audioCtx.state === 'suspended') {
-                 audioCtx.resume();
-             }
-         } catch (e) {
-             // Method 2: Fallback using Audio element with data URI (no external files)
-             try {
-                 const audioContext = new(window.AudioContext || window.webkitAudioContext)();
-                 const sampleRate = 44100;
-                 const duration = 0.5;
-                 const samples = duration * sampleRate;
-                 const buffer = audioContext.createBuffer(1, samples, sampleRate);
-                 const channelData = buffer.getChannelData(0);
+            const audioCtx =
+                new(
+                    window.AudioContext ||
+                    window.webkitAudioContext
+                )();
 
-                 // Generate a simple beep waveform
-                 for (let i = 0; i < samples; i++) {
-                     channelData[i] = Math.sin(2 * Math.PI * 880 * i / sampleRate);
-                     // Fade out
-                     if (i > samples * 0.8) {
-                         channelData[i] *= (1 - (i - samples * 0.8) / (samples * 0.2));
-                     }
-                 }
+            const oscillator =
+                audioCtx.createOscillator();
 
-                 const source = audioContext.createBufferSource();
-                 source.buffer = buffer;
-                 source.connect(audioContext.destination);
-                 source.start();
+            const gainNode =
+                audioCtx.createGain();
 
-                 if (audioContext.state === 'suspended') {
-                     audioContext.resume();
-                 }
-             } catch (e2) {
-                 console.log("Audio not supported in this browser");
-             }
-         }
-     }
 
-     // Function to show visual warning and play sound
-     let warningTimeout = null;
-     let lastWarningTime = 0;
-     let violationCount = 0;
+            oscillator.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
 
-     function triggerWarning(message) {
-         const now = Date.now();
 
-         // Limit warnings to once every 3 seconds to avoid spamming
-         if (now - lastWarningTime < 3000) return;
-         lastWarningTime = now;
+            oscillator.type = 'sine';
 
-         // Play sound alert
-         playWarningSound();
+            oscillator.frequency.value =
+                880;
 
-         // Increment violation count
-         violationCount++;
-         console.log(`⚠️ Warning ${violationCount}: ${message}`);
+            gainNode.gain.value =
+                0.3;
 
-         // Show warning indicator
-         warningIndicator.style.display = "flex";
-         warningIndicator.style.animation = "warningPulse 0.5s ease";
 
-         // Change camera border to red with animation
-         cameraContainer.style.border = "3px solid #ff0000";
-         cameraContainer.style.animation = "soundWave 0.5s ease";
-         cameraContainer.style.boxShadow = "0 0 20px rgba(255,0,0,0.5)";
+            oscillator.start();
 
-         // Change recording indicator to red
-         recordingIndicator.style.background = "rgba(220, 53, 69, 0.9)";
-         greenDot.style.background = "#ff0000";
-         recordingText.innerText = "WARNING!";
 
-         // Create floating warning message
-         const warningMsg = document.createElement("div");
-         warningMsg.style.cssText = `
+            gainNode.gain.exponentialRampToValueAtTime(
+                0.00001,
+                audioCtx.currentTime + 0.5
+            );
+
+
+            oscillator.stop(
+                audioCtx.currentTime + 0.5
+            );
+
+
+            if (
+                audioCtx.state ===
+                'suspended'
+            ) {
+
+                audioCtx.resume();
+            }
+
+        } catch (e) {
+
+            try {
+
+                const audioContext =
+                    new(
+                        window.AudioContext ||
+                        window.webkitAudioContext
+                    )();
+
+                const sampleRate =
+                    44100;
+
+                const duration =
+                    0.5;
+
+                const samples =
+                    duration * sampleRate;
+
+                const buffer =
+                    audioContext.createBuffer(
+                        1,
+                        samples,
+                        sampleRate
+                    );
+
+                const channelData =
+                    buffer.getChannelData(0);
+
+
+                for (
+                    let i = 0; i < samples; i++
+                ) {
+
+                    channelData[i] =
+                        Math.sin(
+                            2 *
+                            Math.PI *
+                            880 *
+                            i /
+                            sampleRate
+                        );
+
+
+                    if (
+                        i >
+                        samples * 0.8
+                    ) {
+
+                        channelData[i] *=
+                            (
+                                1 -
+                                (
+                                    i -
+                                    samples * 0.8
+                                ) /
+                                (
+                                    samples * 0.2
+                                )
+                            );
+                    }
+                }
+
+
+                const source =
+                    audioContext.createBufferSource();
+
+                source.buffer = buffer;
+
+                source.connect(
+                    audioContext.destination
+                );
+
+                source.start();
+
+
+                if (
+                    audioContext.state ===
+                    'suspended'
+                ) {
+
+                    audioContext.resume();
+                }
+
+            } catch (e2) {
+
+                console.log(
+                    "Audio not supported in this browser"
+                );
+            }
+        }
+    }
+
+
+    let warningTimeout = null;
+    let lastWarningTime = 0;
+    let violationCount = 0;
+
+
+    function triggerWarning(message) {
+
+        const now = Date.now();
+
+
+        if (
+            now - lastWarningTime <
+            3000
+        ) return;
+
+
+        lastWarningTime = now;
+
+
+        playWarningSound();
+
+
+        violationCount++;
+
+
+        console.log(
+            `⚠️ Warning ${violationCount}: ${message}`
+        );
+
+
+        warningIndicator.style.display =
+            "flex";
+
+        warningIndicator.style.animation =
+            "warningPulse 0.5s ease";
+
+
+        cameraContainer.style.border =
+            "3px solid #ff0000";
+
+        cameraContainer.style.animation =
+            "soundWave 0.5s ease";
+
+        cameraContainer.style.boxShadow =
+            "0 0 20px rgba(255,0,0,0.5)";
+
+
+        recordingIndicator.style.background =
+            "rgba(220, 53, 69, 0.9)";
+
+        greenDot.style.background =
+            "#ff0000";
+
+        recordingText.innerText =
+            "WARNING!";
+
+
+        const warningMsg =
+            document.createElement("div");
+
+        warningMsg.style.cssText = `
       position: fixed;
       top: 20%;
       left: 50%;
@@ -679,302 +963,767 @@
       white-space: nowrap;
       text-align: center;
     `;
-         warningMsg.innerHTML = `⚠️ ${message} ⚠️`;
-         document.body.appendChild(warningMsg);
 
-         // Remove warning message after 2 seconds
-         setTimeout(() => {
-             if (warningMsg && warningMsg.parentNode) {
-                 warningMsg.style.opacity = "0";
-                 warningMsg.style.transition = "opacity 0.5s";
-                 setTimeout(() => {
-                     if (warningMsg && warningMsg.parentNode) {
-                         warningMsg.parentNode.removeChild(warningMsg);
-                     }
-                 }, 500);
-             }
-         }, 2000);
 
-         // Reset warning indicator after 2 seconds
-         if (warningTimeout) clearTimeout(warningTimeout);
-         warningTimeout = setTimeout(() => {
-             warningIndicator.style.display = "none";
-             cameraContainer.style.border = "none";
-             cameraContainer.style.animation = "";
-             cameraContainer.style.boxShadow = "0 10px 40px rgba(0,0,0,0.3), 0 0 0 2px rgba(255,255,255,0.1) inset";
-             recordingIndicator.style.background = "rgba(76, 175, 80, 0.9)";
-             greenDot.style.background = "#4caf50";
-             recordingText.innerText = "TRACKING";
-         }, 2000);
-     }
+        warningMsg.innerHTML =
+            `⚠️ ${message} ⚠️`;
 
-     // Eye and head movement detection using motion analysis
-     let previousFrameData = null;
-     let lookingAwayCounter = 0;
-     let frameAnalysisInterval = null;
 
-     function analyzeEyeMovement() {
-         if (!video.videoWidth || video.readyState !== 4) return;
+        document.body.appendChild(
+            warningMsg
+        );
 
-         // Set canvas size to match video
-         canvas.width = video.videoWidth;
-         canvas.height = video.videoHeight;
 
-         const ctx = canvas.getContext('2d');
+        setTimeout(() => {
 
-         // Draw current video frame to canvas for analysis
-         ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+            if (
+                warningMsg &&
+                warningMsg.parentNode
+            ) {
 
-         // Get image data for motion detection
-         const currentImageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+                warningMsg.style.opacity =
+                    "0";
 
-         if (previousFrameData) {
-             // Calculate motion between frames
-             let motionAmount = 0;
-             let motionThreshold = 30; // Sensitivity threshold
+                warningMsg.style.transition =
+                    "opacity 0.5s";
 
-             // Compare pixel differences
-             for (let i = 0; i < currentImageData.data.length; i += 4) {
-                 const rDiff = Math.abs(currentImageData.data[i] - previousFrameData.data[i]);
-                 const gDiff = Math.abs(currentImageData.data[i + 1] - previousFrameData.data[i + 1]);
-                 const bDiff = Math.abs(currentImageData.data[i + 2] - previousFrameData.data[i + 2]);
-                 const avgDiff = (rDiff + gDiff + bDiff) / 3;
 
-                 if (avgDiff > motionThreshold) {
-                     motionAmount++;
-                 }
-             }
+                setTimeout(() => {
 
-             // Calculate percentage of changed pixels
-             const totalPixels = canvas.width * canvas.height;
-             const motionPercentage = (motionAmount / totalPixels) * 100;
+                    if (
+                        warningMsg &&
+                        warningMsg.parentNode
+                    ) {
 
-             // Draw motion heatmap for debugging (optional visualization)
-             ctx.fillStyle = 'rgba(255, 0, 0, 0.3)';
+                        warningMsg.parentNode.removeChild(
+                            warningMsg
+                        );
+                    }
 
-             // Detect significant movement (looking away or moving eyes excessively)
-             if (motionPercentage > 25) { // More than 25% of frame changed
-                 lookingAwayCounter++;
+                }, 500);
+            }
 
-                 if (lookingAwayCounter > 3) { // Sustained movement for multiple frames
-                     triggerWarning("Don't look away! Stay focused on your exam");
-                     lookingAwayCounter = 0;
-                 }
+        }, 2000);
 
-                 // Visual feedback on canvas
-                 ctx.fillStyle = 'rgba(255, 0, 0, 0.2)';
-                 ctx.fillRect(0, 0, canvas.width, canvas.height);
-                 ctx.font = "20px Arial";
-                 ctx.fillStyle = "red";
-                 ctx.shadowBlur = 0;
-                 ctx.fillText("⚠️ MOVEMENT DETECTED", 20, 50);
 
-             } else if (motionPercentage > 15) { // Small movements (normal)
-                 lookingAwayCounter = Math.max(0, lookingAwayCounter - 1);
-                 ctx.fillStyle = 'rgba(255, 255, 0, 0.1)';
-                 ctx.fillRect(0, 0, canvas.width, canvas.height);
+        if (warningTimeout)
+            clearTimeout(
+                warningTimeout
+            );
 
-                 // Draw eye tracking guide
-                 ctx.beginPath();
-                 ctx.arc(canvas.width / 2, canvas.height / 2, 50, 0, 2 * Math.PI);
-                 ctx.strokeStyle = "yellow";
-                 ctx.lineWidth = 2;
-                 ctx.stroke();
 
-             } else {
-                 lookingAwayCounter = Math.max(0, lookingAwayCounter - 0.5);
+        warningTimeout =
+            setTimeout(() => {
 
-                 // Draw normal eye tracking zone
-                 ctx.beginPath();
-                 ctx.arc(canvas.width / 2, canvas.height / 2, 60, 0, 2 * Math.PI);
-                 ctx.strokeStyle = "green";
-                 ctx.lineWidth = 2;
-                 ctx.stroke();
+                warningIndicator.style.display =
+                    "none";
 
-                 ctx.font = "14px Arial";
-                 ctx.fillStyle = "green";
-                 ctx.fillText("✓ EYES FOCUSED", canvas.width - 120, 30);
-             }
+                cameraContainer.style.border =
+                    "none";
 
-             // Draw face detection zone guide
-             ctx.strokeStyle = "rgba(255, 255, 255, 0.5)";
-             ctx.lineWidth = 1;
-             ctx.strokeRect(50, 50, canvas.width - 100, canvas.height - 100);
+                cameraContainer.style.animation =
+                    "";
 
-             // Draw center target
-             ctx.beginPath();
-             ctx.arc(canvas.width / 2, canvas.height / 2, 5, 0, 2 * Math.PI);
-             ctx.fillStyle = "rgba(255, 255, 255, 0.8)";
-             ctx.fill();
+                cameraContainer.style.boxShadow =
+                    "0 10px 40px rgba(0,0,0,0.3), 0 0 0 2px rgba(255,255,255,0.1) inset";
 
-         } else {
-             // First frame, just show guide
-             ctx.strokeStyle = "green";
-             ctx.lineWidth = 2;
-             ctx.strokeRect(50, 50, canvas.width - 100, canvas.height - 100);
-             ctx.font = "16px Arial";
-             ctx.fillStyle = "white";
-             ctx.fillText("Position your face in the center", canvas.width / 2 - 120, 40);
-         }
+                recordingIndicator.style.background =
+                    "rgba(76, 175, 80, 0.9)";
 
-         // Store current frame for next comparison
-         previousFrameData = currentImageData;
-     }
+                greenDot.style.background =
+                    "#4caf50";
 
-     // Start frame analysis
-     function startFrameAnalysis() {
-         if (frameAnalysisInterval) clearInterval(frameAnalysisInterval);
-         frameAnalysisInterval = setInterval(analyzeEyeMovement, 500); // Analyze every 0.5 seconds
-     }
+                recordingText.innerText =
+                    "TRACKING";
 
-     // Initialize camera
-     if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-         navigator.mediaDevices.getUserMedia({ video: true })
-             .then(function(stream) {
-                 video.srcObject = stream;
-                 video.onloadedmetadata = () => {
-                     video.play();
-                     startFrameAnalysis();
-                 };
-             })
-             .catch(function(error) {
-                 console.error("Camera error:", error);
-                 videoWrapper.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
-                 videoWrapper.style.display = "flex";
-                 videoWrapper.style.alignItems = "center";
-                 videoWrapper.style.justifyContent = "center";
+            }, 2000);
+    }
 
-                 const errorMsg = document.createElement("div");
-                 errorMsg.style.cssText = `
+
+    let previousFrameData = null;
+    let lookingAwayCounter = 0;
+    let frameAnalysisInterval = null;
+
+
+    function analyzeEyeMovement() {
+
+        if (!video.videoWidth ||
+            video.readyState !== 4
+        ) return;
+
+
+        canvas.width =
+            video.videoWidth;
+
+        canvas.height =
+            video.videoHeight;
+
+
+        const ctx =
+            canvas.getContext('2d');
+
+
+        ctx.drawImage(
+            video,
+            0,
+            0,
+            canvas.width,
+            canvas.height
+        );
+
+
+        const currentImageData =
+            ctx.getImageData(
+                0,
+                0,
+                canvas.width,
+                canvas.height
+            );
+
+
+        if (previousFrameData) {
+
+            let motionAmount = 0;
+
+            let motionThreshold = 30;
+
+
+            for (
+                let i = 0; i <
+                currentImageData.data.length; i += 4
+            ) {
+
+                const rDiff =
+                    Math.abs(
+                        currentImageData.data[i] -
+                        previousFrameData.data[i]
+                    );
+
+
+                const gDiff =
+                    Math.abs(
+                        currentImageData.data[i + 1] -
+                        previousFrameData.data[i + 1]
+                    );
+
+
+                const bDiff =
+                    Math.abs(
+                        currentImageData.data[i + 2] -
+                        previousFrameData.data[i + 2]
+                    );
+
+
+                const avgDiff =
+                    (
+                        rDiff +
+                        gDiff +
+                        bDiff
+                    ) / 3;
+
+
+                if (
+                    avgDiff >
+                    motionThreshold
+                ) {
+
+                    motionAmount++;
+                }
+            }
+
+
+            const totalPixels =
+                canvas.width *
+                canvas.height;
+
+
+            const motionPercentage =
+                (
+                    motionAmount /
+                    totalPixels
+                ) * 100;
+
+
+            ctx.fillStyle =
+                'rgba(255, 0, 0, 0.3)';
+
+
+            if (
+                motionPercentage >
+                25
+            ) {
+
+                lookingAwayCounter++;
+
+
+                if (
+                    lookingAwayCounter >
+                    3
+                ) {
+
+                    triggerWarning(
+                        "Don't look away! Stay focused on your exam"
+                    );
+
+                    lookingAwayCounter =
+                        0;
+                }
+
+
+                ctx.fillStyle =
+                    'rgba(255, 0, 0, 0.2)';
+
+                ctx.fillRect(
+                    0,
+                    0,
+                    canvas.width,
+                    canvas.height
+                );
+
+
+                ctx.font =
+                    "20px Arial";
+
+                ctx.fillStyle =
+                    "red";
+
+                ctx.shadowBlur =
+                    0;
+
+                ctx.fillText(
+                    "⚠️ MOVEMENT DETECTED",
+                    20,
+                    50
+                );
+
+            } else if (
+                motionPercentage >
+                15
+            ) {
+
+                lookingAwayCounter =
+                    Math.max(
+                        0,
+                        lookingAwayCounter - 1
+                    );
+
+
+                ctx.fillStyle =
+                    'rgba(255, 255, 0, 0.1)';
+
+                ctx.fillRect(
+                    0,
+                    0,
+                    canvas.width,
+                    canvas.height
+                );
+
+
+                ctx.beginPath();
+
+                ctx.arc(
+                    canvas.width / 2,
+                    canvas.height / 2,
+                    50,
+                    0,
+                    2 * Math.PI
+                );
+
+                ctx.strokeStyle =
+                    "yellow";
+
+                ctx.lineWidth =
+                    2;
+
+                ctx.stroke();
+
+            } else {
+
+                lookingAwayCounter =
+                    Math.max(
+                        0,
+                        lookingAwayCounter - 0.5
+                    );
+
+
+                ctx.beginPath();
+
+                ctx.arc(
+                    canvas.width / 2,
+                    canvas.height / 2,
+                    60,
+                    0,
+                    2 * Math.PI
+                );
+
+                ctx.strokeStyle =
+                    "green";
+
+                ctx.lineWidth =
+                    2;
+
+                ctx.stroke();
+
+
+                ctx.font =
+                    "14px Arial";
+
+                ctx.fillStyle =
+                    "green";
+
+                ctx.fillText(
+                    "✓ EYES FOCUSED",
+                    canvas.width - 120,
+                    30
+                );
+            }
+
+
+            ctx.strokeStyle =
+                "rgba(255, 255, 255, 0.5)";
+
+            ctx.lineWidth =
+                1;
+
+            ctx.strokeRect(
+                50,
+                50,
+                canvas.width - 100,
+                canvas.height - 100
+            );
+
+
+            ctx.beginPath();
+
+            ctx.arc(
+                canvas.width / 2,
+                canvas.height / 2,
+                5,
+                0,
+                2 * Math.PI
+            );
+
+            ctx.fillStyle =
+                "rgba(255, 255, 255, 0.8)";
+
+            ctx.fill();
+
+        } else {
+
+            ctx.strokeStyle =
+                "green";
+
+            ctx.lineWidth =
+                2;
+
+            ctx.strokeRect(
+                50,
+                50,
+                canvas.width - 100,
+                canvas.height - 100
+            );
+
+            ctx.font =
+                "16px Arial";
+
+            ctx.fillStyle =
+                "white";
+
+            ctx.fillText(
+                "Position your face in the center",
+                canvas.width / 2 - 120,
+                40
+            );
+        }
+
+
+        previousFrameData =
+            currentImageData;
+    }
+
+
+    function startFrameAnalysis() {
+
+        if (frameAnalysisInterval)
+            clearInterval(
+                frameAnalysisInterval
+            );
+
+        frameAnalysisInterval =
+            setInterval(
+                analyzeEyeMovement,
+                500
+            );
+    }
+
+
+    if (
+        navigator.mediaDevices &&
+        navigator.mediaDevices.getUserMedia
+    ) {
+
+        navigator.mediaDevices.getUserMedia({
+            video: true
+        })
+
+        .then(function(stream) {
+
+            video.srcObject =
+                stream;
+
+
+            video.onloadedmetadata =
+                () => {
+
+                    video.play();
+
+                    startFrameAnalysis();
+                };
+
+        })
+
+        .catch(function(error) {
+
+            console.error(
+                "Camera error:",
+                error
+            );
+
+
+            videoWrapper.style.background =
+                "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+
+            videoWrapper.style.display =
+                "flex";
+
+            videoWrapper.style.alignItems =
+                "center";
+
+            videoWrapper.style.justifyContent =
+                "center";
+
+
+            const errorMsg =
+                document.createElement("div");
+
+
+            errorMsg.style.cssText = `
           color: white;
           text-align: center;
           font-family: 'Segoe UI', sans-serif;
           padding: 20px;
         `;
-                 errorMsg.innerHTML = "⚠️ Camera access denied<br><small>Camera is required for exam monitoring</small>";
-                 videoWrapper.appendChild(errorMsg);
 
-                 recordingIndicator.style.background = "rgba(220, 53, 69, 0.9)";
-                 recordingText.innerText = "NO CAMERA";
-             });
-     } else {
-         videoWrapper.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
-         videoWrapper.style.display = "flex";
-         videoWrapper.style.alignItems = "center";
-         videoWrapper.style.justifyContent = "center";
 
-         const errorMsg = document.createElement("div");
-         errorMsg.style.cssText = `
+            errorMsg.innerHTML =
+                "⚠️ Camera access denied<br><small>Camera is required for exam monitoring</small>";
+
+
+            videoWrapper.appendChild(
+                errorMsg
+            );
+
+
+            recordingIndicator.style.background =
+                "rgba(220, 53, 69, 0.9)";
+
+            recordingText.innerText =
+                "NO CAMERA";
+        });
+
+    } else {
+
+        videoWrapper.style.background =
+            "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+
+        videoWrapper.style.display =
+            "flex";
+
+        videoWrapper.style.alignItems =
+            "center";
+
+        videoWrapper.style.justifyContent =
+            "center";
+
+
+        const errorMsg =
+            document.createElement("div");
+
+
+        errorMsg.style.cssText = `
       color: white;
       text-align: center;
       font-family: 'Segoe UI', sans-serif;
       padding: 20px;
     `;
-         errorMsg.innerHTML = "📷 Camera not supported<br><small>Your browser doesn't support camera access</small>";
-         videoWrapper.appendChild(errorMsg);
-     }
 
-     // Make camera draggable
-     let isDragging = false;
-     let currentX;
-     let currentY;
-     let initialX;
-     let initialY;
-     let xOffset = 0;
-     let yOffset = 0;
-     let isResizing = false;
 
-     cameraContainer.addEventListener("mousedown", dragStart);
-     document.addEventListener("mousemove", drag);
-     document.addEventListener("mouseup", dragEnd);
+        errorMsg.innerHTML =
+            "📷 Camera not supported<br><small>Your browser doesn't support camera access</small>";
 
-     function dragStart(e) {
-         if (e.target === minimizeBtn || e.target === closeBtn ||
-             e.target.parentElement === buttonsContainer || isResizing) return;
 
-         initialX = e.clientX - xOffset;
-         initialY = e.clientY - yOffset;
+        videoWrapper.appendChild(
+            errorMsg
+        );
+    }
 
-         if (e.target === cameraContainer || cameraContainer.contains(e.target)) {
-             isDragging = true;
-             cameraContainer.style.cursor = "grabbing";
-             cameraContainer.style.opacity = "0.95";
-         }
-     }
 
-     function drag(e) {
-         if (isDragging) {
-             e.preventDefault();
-             currentX = e.clientX - initialX;
-             currentY = e.clientY - initialY;
+    // Make camera draggable
 
-             xOffset = currentX;
-             yOffset = currentY;
+    let isDragging = false;
 
-             const maxX = window.innerWidth - cameraContainer.offsetWidth;
-             const maxY = window.innerHeight - cameraContainer.offsetHeight;
-             currentX = Math.min(Math.max(0, currentX), maxX);
-             currentY = Math.min(Math.max(0, currentY), maxY);
+    let currentX;
+    let currentY;
 
-             cameraContainer.style.left = `${currentX}px`;
-             cameraContainer.style.top = `${currentY}px`;
-             cameraContainer.style.right = "auto";
-             cameraContainer.style.bottom = "auto";
-             cameraContainer.style.transform = "scale(1.02)";
-         }
-     }
+    let initialX;
+    let initialY;
 
-     function dragEnd(e) {
-         isDragging = false;
-         cameraContainer.style.cursor = "move";
-         cameraContainer.style.opacity = "1";
-         cameraContainer.style.transform = "scale(1)";
-     }
+    let xOffset = 0;
+    let yOffset = 0;
 
-     // Minimize functionality
-     let isMinimized = false;
-     let originalSize = { width: "350px", height: "260px" };
+    let isResizing = false;
 
-     minimizeBtn.addEventListener("click", function(e) {
-         e.stopPropagation();
-         if (!isMinimized) {
-             originalSize = {
-                 width: cameraContainer.style.width,
-                 height: cameraContainer.style.height
-             };
-             cameraContainer.style.width = "180px";
-             cameraContainer.style.height = "45px";
-             videoWrapper.style.opacity = "0";
-             recordingIndicator.style.opacity = "0";
-             minimizeBtn.innerHTML = "+";
-             isMinimized = true;
-         } else {
-             cameraContainer.style.width = originalSize.width;
-             cameraContainer.style.height = originalSize.height;
-             videoWrapper.style.opacity = "1";
-             recordingIndicator.style.opacity = "1";
-             minimizeBtn.innerHTML = "−";
-             isMinimized = false;
-         }
-     });
 
-     // Close functionality
-     closeBtn.addEventListener("click", function(e) {
-         e.stopPropagation();
-         if (video.srcObject) {
-             const tracks = video.srcObject.getTracks();
-             tracks.forEach(track => track.stop());
-         }
-         if (frameAnalysisInterval) {
-             clearInterval(frameAnalysisInterval);
-         }
-         cameraContainer.remove();
-         triggerWarning("⚠️ Camera monitoring stopped! This violation has been recorded ⚠️");
-     });
+    cameraContainer.addEventListener(
+        "mousedown",
+        dragStart
+    );
 
-     // Add resize handle
-     const resizeHandle = document.createElement("div");
-     resizeHandle.style.cssText = `
+    document.addEventListener(
+        "mousemove",
+        drag
+    );
+
+    document.addEventListener(
+        "mouseup",
+        dragEnd
+    );
+
+
+    function dragStart(e) {
+
+        if (
+            e.target === minimizeBtn ||
+            e.target === closeBtn ||
+            e.target.parentElement === buttonsContainer ||
+            isResizing
+        ) return;
+
+
+        initialX =
+            e.clientX - xOffset;
+
+        initialY =
+            e.clientY - yOffset;
+
+
+        if (
+            e.target === cameraContainer ||
+            cameraContainer.contains(e.target)
+        ) {
+
+            isDragging = true;
+
+            cameraContainer.style.cursor =
+                "grabbing";
+
+            cameraContainer.style.opacity =
+                "0.95";
+        }
+    }
+
+
+    function drag(e) {
+
+        if (isDragging) {
+
+            e.preventDefault();
+
+
+            currentX =
+                e.clientX - initialX;
+
+            currentY =
+                e.clientY - initialY;
+
+
+            xOffset =
+                currentX;
+
+            yOffset =
+                currentY;
+
+
+            const maxX =
+                window.innerWidth -
+                cameraContainer.offsetWidth;
+
+            const maxY =
+                window.innerHeight -
+                cameraContainer.offsetHeight;
+
+
+            currentX =
+                Math.min(
+                    Math.max(0, currentX),
+                    maxX
+                );
+
+
+            currentY =
+                Math.min(
+                    Math.max(0, currentY),
+                    maxY
+                );
+
+
+            cameraContainer.style.left =
+                `${currentX}px`;
+
+            cameraContainer.style.top =
+                `${currentY}px`;
+
+            cameraContainer.style.right =
+                "auto";
+
+            cameraContainer.style.bottom =
+                "auto";
+
+            cameraContainer.style.transform =
+                "scale(1.02)";
+        }
+    }
+
+
+    function dragEnd(e) {
+
+        isDragging = false;
+
+        cameraContainer.style.cursor =
+            "move";
+
+        cameraContainer.style.opacity =
+            "1";
+
+        cameraContainer.style.transform =
+            "scale(1)";
+    }
+
+
+    // Minimize functionality
+
+    let isMinimized = false;
+
+    let originalSize = {
+        width: "350px",
+        height: "260px"
+    };
+
+
+    minimizeBtn.addEventListener(
+        "click",
+        function(e) {
+
+            e.stopPropagation();
+
+
+            if (!isMinimized) {
+
+                originalSize = {
+
+                    width: cameraContainer.style.width,
+
+                    height: cameraContainer.style.height
+                };
+
+
+                cameraContainer.style.width =
+                    "180px";
+
+                cameraContainer.style.height =
+                    "45px";
+
+                videoWrapper.style.opacity =
+                    "0";
+
+                recordingIndicator.style.opacity =
+                    "0";
+
+                minimizeBtn.innerHTML =
+                    "+";
+
+                isMinimized =
+                    true;
+
+            } else {
+
+                cameraContainer.style.width =
+                    originalSize.width;
+
+                cameraContainer.style.height =
+                    originalSize.height;
+
+                videoWrapper.style.opacity =
+                    "1";
+
+                recordingIndicator.style.opacity =
+                    "1";
+
+                minimizeBtn.innerHTML =
+                    "−";
+
+                isMinimized =
+                    false;
+            }
+        }
+    );
+
+
+    // Close functionality
+
+    closeBtn.addEventListener(
+        "click",
+        function(e) {
+
+            e.stopPropagation();
+
+
+            if (video.srcObject) {
+
+                const tracks =
+                    video.srcObject.getTracks();
+
+                tracks.forEach(
+                    track => track.stop()
+                );
+            }
+
+
+            if (frameAnalysisInterval) {
+
+                clearInterval(
+                    frameAnalysisInterval
+                );
+            }
+
+
+            cameraContainer.remove();
+
+
+            triggerWarning(
+                "⚠️ Camera monitoring stopped! This violation has been recorded ⚠️"
+            );
+        }
+    );
+
+
+    // Add resize handle
+
+    const resizeHandle =
+        document.createElement("div");
+
+
+    resizeHandle.style.cssText = `
     position: absolute;
     bottom: 0;
     right: 0;
@@ -985,164 +1734,377 @@
     border-radius: 0 0 15px 0;
     z-index: 10002;
   `;
-     cameraContainer.appendChild(resizeHandle);
 
-     let startWidth, startHeight, startX, startY;
 
-     resizeHandle.addEventListener("mousedown", function(e) {
-         isResizing = true;
-         startWidth = cameraContainer.offsetWidth;
-         startHeight = cameraContainer.offsetHeight;
-         startX = e.clientX;
-         startY = e.clientY;
-         e.preventDefault();
-         e.stopPropagation();
-     });
+    cameraContainer.appendChild(
+        resizeHandle
+    );
 
-     document.addEventListener("mousemove", function(e) {
-         if (isResizing) {
-             const newWidth = startWidth + (e.clientX - startX);
-             const newHeight = startHeight + (e.clientY - startY);
 
-             const constrainedWidth = Math.min(Math.max(200, newWidth), 700);
-             const constrainedHeight = Math.min(Math.max(150, newHeight), 500);
+    let startWidth;
+    let startHeight;
+    let startX;
+    let startY;
 
-             cameraContainer.style.width = `${constrainedWidth}px`;
-             cameraContainer.style.height = `${constrainedHeight}px`;
-             videoWrapper.style.height = `calc(100% - 35px)`;
-         }
-     });
 
-     document.addEventListener("mouseup", function(e) {
-         isResizing = false;
-     });
+    resizeHandle.addEventListener(
+        "mousedown",
+        function(e) {
 
-     // Add hover effect for resize handle
-     resizeHandle.onmouseover = () => {
-         resizeHandle.style.background = "linear-gradient(135deg, transparent 50%, rgba(255,255,255,0.6) 50%)";
-     };
-     resizeHandle.onmouseout = () => {
-         resizeHandle.style.background = "linear-gradient(135deg, transparent 50%, rgba(255,255,255,0.3) 50%)";
-     };
- }
+            isResizing = true;
 
- // ---------------- SAVE ANSWER ----------------
- function saveAns(i, val) {
-     answers[i] = val;
+            startWidth =
+                cameraContainer.offsetWidth;
 
-     // 🔥 MARK BUTTON GREEN (ATTEMPTED)
-     let btns = document.getElementsByClassName("q-btn");
-     btns[i].style.background = "#fa0909";
-     btns[i].style.color = "white";
- }
+            startHeight =
+                cameraContainer.offsetHeight;
 
- // ---------------- TIMER WITH VOICE ALERTS ----------------
- function startTimer() {
-     let t = setInterval(() => {
-         time--;
+            startX =
+                e.clientX;
 
-         let minutes = Math.floor(time / 60);
-         let seconds = time % 60;
+            startY =
+                e.clientY;
 
-         document.getElementById("timer").innerText = `${minutes}:${seconds < 10 ? '0' + seconds : seconds}`;
+            e.preventDefault();
 
-         // 🔥 VOICE ALERT: 5 minutes remaining
-         if (time === 300 && !voiceAlertTriggered5Min) {
-             speakMessage("Attention! Only 5 minutes remaining. Please complete your exam quickly.");
-             voiceAlertTriggered5Min = true;
-         }
+            e.stopPropagation();
+        }
+    );
 
-         // 🔥 VOICE ALERT: 1 minute remaining
-         if (time === 60 && !voiceAlertTriggered1Min) {
-             speakMessage("Just one minute left! Hurry up and finish your exam.");
-             voiceAlertTriggered1Min = true;
-         }
 
-         if (time <= 0) {
-             clearInterval(t);
-             speakMessage("Time's up! Submitting your exam now.");
-             setTimeout(() => {
-                 submitExam();
-             }, 1000);
-         }
-     }, 1000);
- }
+    document.addEventListener(
+        "mousemove",
+        function(e) {
 
- // SUBMIT
- function submitExam() {
-     localStorage.setItem("answers", JSON.stringify(answers));
-     localStorage.setItem("questions", JSON.stringify(selected));
-     window.location = "result.html";
- }
+            if (isResizing) {
 
- // ---------------- RESULT TIMER ----------------
- let count = 10; // 5 minutes = 600 seconds
- let timerInterval = null;
+                const newWidth =
+                    startWidth +
+                    (
+                        e.clientX -
+                        startX
+                    );
 
- function startResultTimer() {
-     // Create progress bar inside timer box if it doesn't exist
-     createProgressBarInTimerBox();
 
-     // Get progress fill element
-     const progressFill = document.getElementById("progressFill");
+                const newHeight =
+                    startHeight +
+                    (
+                        e.clientY -
+                        startY
+                    );
 
-     // Reset progress bar to full
-     if (progressFill) {
-         progressFill.style.width = "100%";
-         progressFill.style.transition = "width 1s linear";
-     }
 
-     // Clear existing interval if any
-     if (timerInterval) clearInterval(timerInterval);
+                const constrainedWidth =
+                    Math.min(
+                        Math.max(
+                            200,
+                            newWidth
+                        ),
+                        700
+                    );
 
-     // Start countdown timer
-     timerInterval = setInterval(() => {
-         count--;
 
-         // Calculate minutes and seconds
-         let minutes = Math.floor(count / 60);
-         let seconds = count % 60;
+                const constrainedHeight =
+                    Math.min(
+                        Math.max(
+                            150,
+                            newHeight
+                        ),
+                        500
+                    );
 
-         // Format the time as MM:SS
-         let formattedTime = `${minutes}:${seconds < 10 ? '0' + seconds : seconds}`;
-         document.getElementById("count").innerText = formattedTime;
 
-         // Update progress bar (based on 600 seconds total)
-         const progressPercentage = (count / 600) * 100;
-         if (progressFill) {
-             progressFill.style.width = `${progressPercentage}%`;
+                cameraContainer.style.width =
+                    `${constrainedWidth}px`;
 
-             // Change color based on remaining time
-             if (count <= 60) { // Last 1 minute (60 seconds)
-                 progressFill.style.background = "#ff4757";
-             } else if (count <= 180) { // Last 3 minutes (180 seconds)
-                 progressFill.style.background = "#ffa502";
-             } else {
-                 progressFill.style.background = "#00e676";
-             }
-         }
+                cameraContainer.style.height =
+                    `${constrainedHeight}px`;
 
-         if (count <= 0) {
-             clearInterval(timerInterval);
-             document.getElementById("count").innerText = "0:00";
-             showResult();
-         }
-     }, 1000);
- }
+                videoWrapper.style.height =
+                    `calc(100% - 35px)`;
+            }
+        }
+    );
 
- // Function to create progress bar inside timer box
- function createProgressBarInTimerBox() {
-     // Check if progress bar already exists
-     if (document.getElementById("progressBarContainer")) return;
 
-     // Find the timer box element
-     const timerBox = document.querySelector('.timer-box');
-     if (!timerBox) return;
+    document.addEventListener(
+        "mouseup",
+        function(e) {
 
-     // Create progress bar container
-     const progressContainer = document.createElement("div");
-     progressContainer.id = "progressBarContainer";
-     progressContainer.style.cssText = `
+            isResizing = false;
+        }
+    );
+
+
+    resizeHandle.onmouseover = () => {
+
+        resizeHandle.style.background =
+            "linear-gradient(135deg, transparent 50%, rgba(255,255,255,0.6) 50%)";
+    };
+
+
+    resizeHandle.onmouseout = () => {
+
+        resizeHandle.style.background =
+            "linear-gradient(135deg, transparent 50%, rgba(255,255,255,0.3) 50%)";
+    };
+}
+
+
+// ---------------- SAVE ANSWER ----------------
+
+function saveAns(i, val) {
+
+    answers[i] = val;
+
+
+    // 🔥 MARK BUTTON GREEN (ATTEMPTED)
+
+    let btns =
+        document.getElementsByClassName(
+            "q-btn"
+        );
+
+
+    btns[i].style.background =
+        "#fa0909";
+
+    btns[i].style.color =
+        "white";
+}
+
+
+// ---------------- TIMER WITH VOICE ALERTS ----------------
+
+function startTimer() {
+
+    let t =
+        setInterval(() => {
+
+            time--;
+
+
+            let minutes =
+                Math.floor(
+                    time / 60
+                );
+
+            let seconds =
+                time % 60;
+
+
+            document.getElementById(
+                    "timer"
+                ).innerText =
+                `${minutes}:${seconds < 10 ? '0' + seconds : seconds}`;
+
+
+            // 🔥 VOICE ALERT: 5 minutes remaining
+
+            if (
+                time === 300 &&
+                !voiceAlertTriggered5Min
+            ) {
+
+                speakMessage(
+                    "Attention! Only 5 minutes remaining. Please complete your exam quickly."
+                );
+
+                voiceAlertTriggered5Min =
+                    true;
+            }
+
+
+            // 🔥 VOICE ALERT: 1 minute remaining
+
+            if (
+                time === 60 &&
+                !voiceAlertTriggered1Min
+            ) {
+
+                speakMessage(
+                    "Just one minute left! Hurry up and finish your exam."
+                );
+
+                voiceAlertTriggered1Min =
+                    true;
+            }
+
+
+            if (time <= 0) {
+
+                clearInterval(t);
+
+
+                speakMessage(
+                    "Time's up! Submitting your exam now."
+                );
+
+
+                setTimeout(() => {
+
+                    submitExam();
+
+                }, 1000);
+            }
+
+        }, 1000);
+}
+
+
+// SUBMIT
+
+function submitExam() {
+
+    localStorage.setItem(
+        "answers",
+        JSON.stringify(answers)
+    );
+
+    localStorage.setItem(
+        "questions",
+        JSON.stringify(selected)
+    );
+
+    window.location =
+        "result.html";
+}
+
+
+// ---------------- RESULT TIMER ----------------
+
+let count = 300; // time is 5 minutes that is 300 seconds
+
+let timerInterval = null;
+
+
+function startResultTimer() {
+
+    createProgressBarInTimerBox();
+
+
+    const progressFill =
+        document.getElementById(
+            "progressFill"
+        );
+
+
+    if (progressFill) {
+
+        progressFill.style.width =
+            "100%";
+
+        progressFill.style.transition =
+            "width 1s linear";
+    }
+
+
+    if (timerInterval)
+        clearInterval(
+            timerInterval
+        );
+
+
+    timerInterval =
+        setInterval(() => {
+
+            count--;
+
+
+            let minutes =
+                Math.floor(
+                    count / 60
+                );
+
+            let seconds =
+                count % 60;
+
+
+            let formattedTime =
+                `${minutes}:${seconds < 10 ? '0' + seconds : seconds}`;
+
+
+            document.getElementById(
+                    "count"
+                ).innerText =
+                formattedTime;
+
+
+            const progressPercentage =
+                (count / 600) * 100;
+
+
+            if (progressFill) {
+
+                progressFill.style.width =
+                    `${progressPercentage}%`;
+
+
+                if (count <= 60) {
+
+                    progressFill.style.background =
+                        "#ff4757";
+
+                } else if (count <= 180) {
+
+                    progressFill.style.background =
+                        "#ffa502";
+
+                } else {
+
+                    progressFill.style.background =
+                        "#00e676";
+                }
+            }
+
+
+            if (count <= 0) {
+
+                clearInterval(
+                    timerInterval
+                );
+
+                document.getElementById(
+                        "count"
+                    ).innerText =
+                    "0:00";
+
+                showResult();
+            }
+
+        }, 1000);
+}
+
+
+// Function to create progress bar inside timer box
+
+function createProgressBarInTimerBox() {
+
+    if (
+        document.getElementById(
+            "progressBarContainer"
+        )
+    ) return;
+
+
+    const timerBox =
+        document.querySelector(
+            '.timer-box'
+        );
+
+
+    if (!timerBox) return;
+
+
+    const progressContainer =
+        document.createElement("div");
+
+
+    progressContainer.id =
+        "progressBarContainer";
+
+
+    progressContainer.style.cssText = `
     margin-top: 15px;
     width: 100%;
     background: rgba(255, 255, 255, 0.1);
@@ -1150,10 +2112,16 @@
     overflow: hidden;
   `;
 
-     // Create progress fill
-     const progressFill = document.createElement("div");
-     progressFill.id = "progressFill";
-     progressFill.style.cssText = `
+
+    const progressFill =
+        document.createElement("div");
+
+
+    progressFill.id =
+        "progressFill";
+
+
+    progressFill.style.cssText = `
     width: 100%;
     height: 6px;
     background: #00e676;
@@ -1161,862 +2129,1166 @@
     border-radius: 10px;
   `;
 
-     progressContainer.appendChild(progressFill);
-     timerBox.appendChild(progressContainer);
- }
 
- // ---------------- SHOW RESULT ----------------
- function showResult() {
+    progressContainer.appendChild(
+        progressFill
+    );
 
-     // Clear timer interval if running
-     if (timerInterval) clearInterval(timerInterval);
 
-     let ans = JSON.parse(localStorage.getItem("answers"));
-     let qs = JSON.parse(localStorage.getItem("questions"));
+    timerBox.appendChild(
+        progressContainer
+    );
+}
 
-     let score = 0;
-     let html = "";
 
-     qs.forEach((q, i) => {
+// ============================================================
+// SHOW RESULT
+// ============================================================
 
-         if (ans[i] === q.correct) {
-             score += 1;
-             html += `<p style="color:green">${q.question} ✔</p>`;
-         } else {
-             html += `<p style="color:red">${q.question} ❌ Correct: ${q.correct}</p>`;
-         }
-     });
+function showResult() {
 
-     html += `<h3>Score: ${score}/12</h3>`;
-     document.getElementById("result").innerHTML = html;
+    // Clear timer interval if running
 
-     // 🔥 SHOW BUTTON AFTER RESULT
-     document.getElementById("pdfBtn").style.display = "inline-block";
- }
+    if (timerInterval)
+        clearInterval(
+            timerInterval
+        );
 
- // ---------------- PDF DOWNLOAD ----------------
- // ---------------- PDF DOWNLOAD ----------------// ============================================================
- // LOAD IMAGE FOR PDF
- // ============================================================
- function loadImageForPDF(src) {
-     return new Promise((resolve, reject) => {
 
-         const img = new Image();
+    let ans =
+        JSON.parse(
+            localStorage.getItem(
+                "answers"
+            )
+        );
 
-         img.onload = function() {
-             resolve(img);
-         };
 
-         img.onerror = function() {
-             console.error("Could not load image:", src);
-             reject(new Error("Image failed to load: " + src));
-         };
+    let qs =
+        JSON.parse(
+            localStorage.getItem(
+                "questions"
+            )
+        );
 
-         img.src = src;
-     });
- }
 
+    // ========================================================
+    // MARKING SYSTEM
+    // EACH CORRECT ANSWER = 0.5 MARK
+    // ========================================================
 
- // ============================================================
- // ADD IMAGE TO PDF
- // ============================================================
- async function addImageToPDF(doc, imagePath, y, maxWidth = 80, maxHeight = 50) {
+    let score = 0;
 
-     try {
 
-         const img = await loadImageForPDF(imagePath);
+    let html = "";
 
-         // Keep original image proportion
-         let width = img.width;
-         let height = img.height;
 
-         const ratio = Math.min(
-             maxWidth / width,
-             maxHeight / height
-         );
+    qs.forEach((q, i) => {
 
-         width = width * ratio;
-         height = height * ratio;
+        if (ans[i] === q.correct) {
 
-         // Check if there is enough space
-         if (y + height > 275) {
-             doc.addPage();
-             y = 15;
-         }
+            // 0.5 MARK FOR EACH CORRECT ANSWER
+            score += 0.5;
 
-         // Center image
-         const x = (210 - width) / 2;
 
-         // Detect image format
-         let format = "JPEG";
+            html +=
+                `<p style="color:green">${q.question} ✔</p>`;
 
-         if (imagePath.toLowerCase().endsWith(".png")) {
-             format = "PNG";
-         }
+        } else {
 
-         doc.addImage(
-             img,
-             format,
-             x,
-             y,
-             width,
-             height
-         );
+            html +=
+                `<p style="color:red">${q.question} ❌ Correct: ${q.correct}</p>`;
+        }
 
-         return y + height + 5;
+    });
 
-     } catch (error) {
 
-         console.error(error);
+    // ========================================================
+    // FULL MARKS
+    // 25 QUESTIONS × 0.5 = 12.5
+    // ========================================================
 
-         // Write a small warning instead of breaking the PDF
-         doc.setTextColor(180, 0, 0);
-         doc.setFontSize(8);
-         doc.text(
-             "[Image could not be loaded: " + imagePath + "]",
-             10,
-             y
-         );
+    const fullMarks =
+        qs.length * 0.5;
 
-         return y + 8;
-     }
- }
 
+    html +=
+        `<h3>Score: ${score.toFixed(1)}/${fullMarks.toFixed(1)}</h3>`;
 
- // ============================================================
- // DOWNLOAD PDF
- // ============================================================
- async function downloadPDF() {
 
-     const { jsPDF } = window.jspdf || {};
+    document.getElementById(
+            "result"
+        ).innerHTML =
+        html;
 
-     if (!jsPDF) {
-         alert("PDF library missing!");
-         return;
-     }
 
-     const qs = JSON.parse(localStorage.getItem("questions")) || [];
-     const ans = JSON.parse(localStorage.getItem("answers")) || {};
+    // 🔥 SHOW BUTTON AFTER RESULT
 
-     const student =
-         localStorage.getItem("student") ||
-         "Unknown Student";
+    document.getElementById(
+            "pdfBtn"
+        ).style.display =
+        "inline-block";
+}
 
-     const section =
-         localStorage.getItem("studentSection") ||
-         "Not Assigned";
 
-     // ========================================================
-     // CREATE PDF
-     // ========================================================
+// ============================================================
+// PDF DOWNLOAD
+// ============================================================
 
-     let doc = new jsPDF();
 
-     let y = 15;
+// ============================================================
+// LOAD IMAGE FOR PDF
+// ============================================================
 
+function loadImageForPDF(src) {
 
-     // ========================================================
-     // HEADER
-     // ========================================================
+    return new Promise(
+        (resolve, reject) => {
 
-     doc.setFillColor(15, 32, 39);
-     doc.rect(0, 0, 210, 40, "F");
+            const img =
+                new Image();
 
 
-     // SCHOOL LOGO
-     try {
+            img.onload =
+                function() {
 
-         const logo = await loadImageForPDF("images/schoolLogo.jpg");
+                    resolve(img);
+                };
 
-         doc.addImage(
-             logo,
-             "JPEG",
-             10,
-             6,
-             25,
-             25
-         );
 
-     } catch (e) {
+            img.onerror =
+                function() {
 
-         console.log("Logo could not be loaded.");
+                    console.error(
+                        "Could not load image:",
+                        src
+                    );
 
-     }
+                    reject(
+                        new Error(
+                            "Image failed to load: " +
+                            src
+                        )
+                    );
+                };
 
 
-     doc.setTextColor(255, 255, 255);
+            img.src =
+                src;
+        }
+    );
+}
 
-     doc.setFontSize(15);
 
-     doc.text(
-         "BRIGHT FUTURE SCHOOL",
-         45,
-         15
-     );
+// ============================================================
+// ADD IMAGE TO PDF
+// ============================================================
 
+async function addImageToPDF(
+    doc,
+    imagePath,
+    y,
+    maxWidth = 80,
+    maxHeight = 50
+) {
 
-     doc.setFontSize(10);
+    try {
 
-     doc.text(
-         "Satdobato, Lalitpur, Nepal",
-         45,
-         22
-     );
+        const img =
+            await loadImageForPDF(
+                imagePath
+            );
 
 
-     doc.setFontSize(12);
+        let width =
+            img.width;
 
-     doc.text(
-         "MCQ Examination Result Report",
-         45,
-         32
-     );
+        let height =
+            img.height;
 
 
-     y = 50;
+        const ratio =
+            Math.min(
+                maxWidth / width,
+                maxHeight / height
+            );
 
 
-     // ========================================================
-     // STUDENT INFORMATION
-     // ========================================================
+        width =
+            width * ratio;
 
-     doc.setTextColor(200, 0, 0);
+        height =
+            height * ratio;
 
-     doc.setFontSize(12);
 
-     doc.text(
-         `Student: ${student}`,
-         10,
-         y
-     );
+        if (
+            y + height > 275
+        ) {
 
-     y += 7;
+            doc.addPage();
 
+            y = 15;
+        }
 
-     doc.setTextColor(0, 0, 0);
 
-     doc.setFontSize(10);
+        const x =
+            (210 - width) / 2;
 
-     doc.text(
-         `Class: 2`,
-         10,
-         y
-     );
 
-     y += 5;
+        let format =
+            "JPEG";
 
 
-     doc.text(
-         `Section: ${section}`,
-         10,
-         y
-     );
+        if (
+            imagePath
+            .toLowerCase()
+            .endsWith(".png")
+        ) {
 
-     y += 5;
+            format =
+                "PNG";
+        }
 
 
-     doc.text(
-         `Exam Type: MCQ`,
-         10,
-         y
-     );
+        doc.addImage(
+            img,
+            format,
+            x,
+            y,
+            width,
+            height
+        );
 
-     y += 5;
 
+        return y +
+            height +
+            5;
 
-     doc.text(
-         `Date: ${new Date().toLocaleString()}`,
-         10,
-         y
-     );
+    } catch (error) {
 
-     y += 8;
+        console.error(error);
 
 
-     doc.line(
-         10,
-         y,
-         200,
-         y
-     );
+        doc.setTextColor(
+            180,
+            0,
+            0
+        );
 
-     y += 8;
 
+        doc.setFontSize(8);
 
-     // ========================================================
-     // QUESTION LABELS
-     // ========================================================
 
-     const labels = [
-         "a)",
-         "b)",
-         "c)",
-         "d)"
-     ];
+        doc.text(
+            "[Image could not be loaded: " +
+            imagePath +
+            "]",
+            10,
+            y
+        );
 
 
-     // ========================================================
-     // QUESTIONS
-     // ========================================================
+        return y + 8;
+    }
+}
 
-     for (let i = 0; i < qs.length; i++) {
 
-         const q = qs[i];
+// ============================================================
+// DOWNLOAD PDF
+// ============================================================
 
+async function downloadPDF() {
 
-         // ----------------------------------------------------
-         // PAGE CHECK
-         // ----------------------------------------------------
+    const { jsPDF } =
+    window.jspdf || {};
 
-         if (y > 250) {
 
-             doc.addPage();
+    if (!jsPDF) {
 
-             y = 15;
-         }
+        alert(
+            "PDF library missing!"
+        );
 
+        return;
+    }
 
-         // ----------------------------------------------------
-         // QUESTION TEXT
-         // ----------------------------------------------------
 
-         doc.setTextColor(0, 0, 0);
+    const qs =
+        JSON.parse(
+            localStorage.getItem(
+                "questions"
+            )
+        ) || [];
 
-         doc.setFontSize(10);
 
-         const questionText =
-             `Q${i + 1}. ${q.question}`;
+    const ans =
+        JSON.parse(
+            localStorage.getItem(
+                "answers"
+            )
+        ) || {};
 
 
-         // Split long questions into multiple lines
-         const questionLines =
-             doc.splitTextToSize(
-                 questionText,
-                 185
-             );
+    const student =
+        localStorage.getItem(
+            "student"
+        ) ||
+        "Unknown Student";
 
 
-         doc.text(
-             questionLines,
-             10,
-             y
-         );
+    const section =
+        localStorage.getItem(
+            "studentSection"
+        ) ||
+        "Not Assigned";
 
 
-         y +=
-             questionLines.length * 5 +
-             3;
+    // ========================================================
+    // CREATE PDF
+    // ========================================================
 
+    let doc =
+        new jsPDF();
 
-         // ----------------------------------------------------
-         // QUESTION IMAGE
-         // ----------------------------------------------------
 
-         if (q.image) {
+    let y =
+        15;
 
-             y = await addImageToPDF(
-                 doc,
-                 q.image,
-                 y,
-                 100,
-                 70
-             );
 
-         }
+    // ========================================================
+    // HEADER
+    // ========================================================
 
+    doc.setFillColor(
+        15,
+        32,
+        39
+    );
 
-         // ----------------------------------------------------
-         // MULTIPLE QUESTION IMAGES
-         // ----------------------------------------------------
 
-         if (
-             q.images &&
-             Array.isArray(q.images)
-         ) {
+    doc.rect(
+        0,
+        0,
+        210,
+        40,
+        "F"
+    );
 
-             for (
-                 const imagePath of q.images
-             ) {
 
-                 y = await addImageToPDF(
-                     doc,
-                     imagePath,
-                     y,
-                     100,
-                     70
-                 );
+    // SCHOOL LOGO
 
-             }
+    try {
 
-         }
+        const logo =
+            await loadImageForPDF(
+                "images/schoolLogo.jpg"
+            );
 
 
-         // ----------------------------------------------------
-         // USER ANSWER
-         // ----------------------------------------------------
+        doc.addImage(
+            logo,
+            "JPEG",
+            10,
+            6,
+            25,
+            25
+        );
 
-         const userAns = ans[i];
+    } catch (e) {
 
+        console.log(
+            "Logo could not be loaded."
+        );
+    }
 
-         // ----------------------------------------------------
-         // OPTIONS
-         // ----------------------------------------------------
 
-         for (
-             let index = 0; index < q.options.length; index++
-         ) {
+    doc.setTextColor(
+        255,
+        255,
+        255
+    );
 
-             let opt = q.options[index];
 
+    doc.setFontSize(
+        15
+    );
 
-             // =================================================
-             // SUPPORT BOTH:
-             //
-             // "Arial"
-             //
-             // AND:
-             //
-             // {
-             //     text: "Arial",
-             //     image: "quiz_images/image01.jpeg"
-             // }
-             // =================================================
 
-             let optText = "";
+    doc.text(
+        "BRIGHT FUTURE SCHOOL",
+        45,
+        15
+    );
 
-             let optImage = null;
 
+    doc.setFontSize(
+        10
+    );
 
-             if (
-                 typeof opt === "string"
-             ) {
 
-                 optText = opt;
+    doc.text(
+        "Satdobato, Lalitpur, Nepal",
+        45,
+        22
+    );
 
-             } else if (
-                 opt &&
-                 typeof opt === "object"
-             ) {
 
-                 optText = opt.text || "";
+    doc.setFontSize(
+        12
+    );
 
-                 optImage = opt.image || null;
-             }
 
+    doc.text(
+        "MCQ Examination Result Report",
+        45,
+        32
+    );
 
-             // -------------------------------------------------
-             // PAGE CHECK
-             // -------------------------------------------------
 
-             if (y > 260) {
+    y =
+        50;
 
-                 doc.addPage();
 
-                 y = 15;
-             }
+    // ========================================================
+    // STUDENT INFORMATION
+    // ========================================================
 
+    doc.setTextColor(
+        200,
+        0,
+        0
+    );
 
-             // -------------------------------------------------
-             // CORRECT / USER ANSWER
-             // -------------------------------------------------
 
-             let isCorrect =
-                 optText === q.correct;
+    doc.setFontSize(
+        12
+    );
 
-             let isUser =
-                 optText === userAns;
 
+    doc.text(
+        `Student: ${student}`,
+        10,
+        y
+    );
 
-             let statusText = "";
 
+    y +=
+        7;
 
-             // -------------------------------------------------
-             // ANSWER COLORS
-             // -------------------------------------------------
 
-             doc.setTextColor(
-                 0,
-                 0,
-                 0
-             );
+    doc.setTextColor(
+        0,
+        0,
+        0
+    );
 
 
-             // USER ANSWER IS CORRECT
-             if (
-                 userAns === q.correct
-             ) {
+    doc.setFontSize(
+        10
+    );
 
-                 if (isCorrect) {
 
-                     doc.setFillColor(
-                         210,
-                         255,
-                         210
-                     );
+    doc.text(
+        `Class: 2`,
+        10,
+        y
+    );
 
-                     doc.rect(
-                         10,
-                         y - 4,
-                         180,
-                         6,
-                         "F"
-                     );
 
-                     doc.setTextColor(
-                         0,
-                         120,
-                         0
-                     );
+    y +=
+        5;
 
-                     statusText = "OK";
-                 }
 
-             }
+    doc.text(
+        `Section: ${section}`,
+        10,
+        y
+    );
 
-             // USER ANSWER IS WRONG
-             else if (
-                 userAns &&
-                 userAns !== q.correct
-             ) {
 
-                 // User's wrong answer
-                 if (isUser) {
+    y +=
+        5;
 
-                     doc.setFillColor(
-                         255,
-                         200,
-                         200
-                     );
 
-                     doc.rect(
-                         10,
-                         y - 4,
-                         180,
-                         6,
-                         "F"
-                     );
+    doc.text(
+        `Exam Type: MCQ`,
+        10,
+        y
+    );
 
-                     doc.setTextColor(
-                         200,
-                         0,
-                         0
-                     );
 
-                     statusText = "X";
-                 }
+    y +=
+        5;
 
 
-                 // Correct answer
-                 else if (isCorrect) {
+    y +=
+        8;
 
-                     doc.setFillColor(
-                         210,
-                         255,
-                         210
-                     );
 
-                     doc.rect(
-                         10,
-                         y - 4,
-                         180,
-                         6,
-                         "F"
-                     );
+    doc.line(
+        10,
+        y,
+        200,
+        y
+    );
 
-                     doc.setTextColor(
-                         0,
-                         120,
-                         0
-                     );
 
-                     statusText = "OK";
-                 }
-             }
+    y +=
+        8;
 
 
-             // -------------------------------------------------
-             // OPTION TEXT
-             // -------------------------------------------------
+    // ========================================================
+    // QUESTION LABELS
+    // ========================================================
 
-             const optionLabel =
-                 labels[index] || "";
+    const labels = [
+        "a)",
+        "b)",
+        "c)",
+        "d)"
+    ];
 
 
-             const optionFullText =
-                 `${optionLabel} ${optText}`;
+    // ========================================================
+    // QUESTIONS
+    // ========================================================
 
+    for (
+        let i = 0; i < qs.length; i++
+    ) {
 
-             const optionLines =
-                 doc.splitTextToSize(
-                     optionFullText,
-                     165
-                 );
+        const q =
+            qs[i];
 
 
-             doc.text(
-                 optionLines,
-                 12,
-                 y
-             );
+        // ----------------------------------------------------
+        // PAGE CHECK
+        // ----------------------------------------------------
 
+        if (y > 250) {
 
-             // -------------------------------------------------
-             // RIGHT SIDE MARK
-             // -------------------------------------------------
+            doc.addPage();
 
-             if (statusText !== "") {
+            y = 15;
+        }
 
-                 doc.setTextColor(
-                     statusText === "OK" ?
-                     0 :
-                     200,
 
-                     statusText === "OK" ?
-                     120 :
-                     0,
+        // ----------------------------------------------------
+        // QUESTION TEXT
+        // ----------------------------------------------------
 
-                     0
-                 );
+        doc.setTextColor(
+            0,
+            0,
+            0
+        );
 
-                 doc.text(
-                     statusText,
-                     185,
-                     y
-                 );
-             }
 
+        doc.setFontSize(
+            10
+        );
 
-             y +=
-                 optionLines.length * 5 +
-                 2;
 
+        const questionText =
+            `Q${i + 1}. ${q.question}`;
 
-             // -------------------------------------------------
-             // OPTION IMAGE
-             // -------------------------------------------------
 
-             if (optImage) {
+        const questionLines =
+            doc.splitTextToSize(
+                questionText,
+                185
+            );
 
-                 y = await addImageToPDF(
-                     doc,
-                     optImage,
-                     y,
-                     70,
-                     50
-                 );
-             }
 
+        doc.text(
+            questionLines,
+            10,
+            y
+        );
 
-             y += 3;
-         }
 
+        y +=
+            questionLines.length *
+            5 +
+            3;
 
-         // Space after question
-         y += 3;
-     }
 
+        // ----------------------------------------------------
+        // QUESTION IMAGE
+        // ----------------------------------------------------
 
-     // ========================================================
-     // FINAL SCORE
-     // ========================================================
+        if (q.image) {
 
-     let score = 0;
+            y =
+                await addImageToPDF(
+                    doc,
+                    q.image,
+                    y,
+                    100,
+                    70
+                );
+        }
 
 
-     qs.forEach(
-         (q, i) => {
+        // ----------------------------------------------------
+        // MULTIPLE QUESTION IMAGES
+        // ----------------------------------------------------
 
-             if (
-                 ans[i] === q.correct
-             ) {
+        if (
+            q.images &&
+            Array.isArray(q.images)
+        ) {
 
-                 score += 1;
-             }
-         }
-     );
+            for (
+                const imagePath of q.images
+            ) {
 
+                y =
+                    await addImageToPDF(
+                        doc,
+                        imagePath,
+                        y,
+                        100,
+                        70
+                    );
+            }
+        }
 
-     if (y > 250) {
 
-         doc.addPage();
+        // ----------------------------------------------------
+        // USER ANSWER
+        // ----------------------------------------------------
 
-         y = 20;
-     }
+        const userAns =
+            ans[i];
 
 
-     y += 8;
+        // ----------------------------------------------------
+        // OPTIONS
+        // ----------------------------------------------------
 
+        for (
+            let index = 0; index < q.options.length; index++
+        ) {
 
-     doc.setDrawColor(0);
+            let opt =
+                q.options[index];
 
-     doc.line(
-         10,
-         y,
-         200,
-         y
-     );
 
+            let optText =
+                "";
 
-     y += 10;
+            let optImage =
+                null;
 
 
-     doc.setFontSize(12);
+            if (
+                typeof opt ===
+                "string"
+            ) {
 
-     doc.setTextColor(
-         0,
-         0,
-         120
-     );
+                optText =
+                    opt;
 
+            } else if (
+                opt &&
+                typeof opt ===
+                "object"
+            ) {
 
-     // IMPORTANT:
-     // qs.length instead of /12
-     doc.text(
-         `FINAL SCORE: ${score} / ${qs.length}`,
-         10,
-         y
-     );
+                optText =
+                    opt.text ||
+                    "";
 
+                optImage =
+                    opt.image ||
+                    null;
+            }
 
-     // ========================================================
-     // EXTRA SPACE
-     // ========================================================
 
-     y += 25;
+            // -------------------------------------------------
+            // PAGE CHECK
+            // -------------------------------------------------
 
+            if (y > 260) {
 
-     // ========================================================
-     // FOOTER PAGE CHECK
-     // ========================================================
+                doc.addPage();
 
-     if (y > 240) {
+                y = 15;
+            }
 
-         doc.addPage();
 
-         y = 20;
-     }
+            // -------------------------------------------------
+            // CORRECT / USER ANSWER
+            // -------------------------------------------------
 
+            let isCorrect =
+                optText ===
+                q.correct;
 
-     doc.setDrawColor(0);
 
-     doc.line(
-         10,
-         y,
-         200,
-         y
-     );
+            let isUser =
+                optText ===
+                userAns;
 
 
-     y += 10;
+            let statusText =
+                "";
 
 
-     doc.setFontSize(10);
+            // -------------------------------------------------
+            // ANSWER COLORS
+            // -------------------------------------------------
 
+            doc.setTextColor(
+                0,
+                0,
+                0
+            );
 
-     // ========================================================
-     // TEACHER
-     // ========================================================
 
-     doc.setTextColor(
-         200,
-         0,
-         0
-     );
+            // USER ANSWER IS CORRECT
 
-     doc.setFont(
-         undefined,
-         "bold"
-     );
+            if (
+                userAns ===
+                q.correct
+            ) {
 
-     doc.text(
-         "Verified By:",
-         10,
-         y
-     );
+                if (isCorrect) {
 
+                    doc.setFillColor(
+                        210,
+                        255,
+                        210
+                    );
 
-     doc.setTextColor(
-         0,
-         120,
-         0
-     );
 
-     doc.setFont(
-         undefined,
-         "normal"
-     );
+                    doc.rect(
+                        10,
+                        y - 4,
+                        180,
+                        6,
+                        "F"
+                    );
 
-     doc.text(
-         "Teacher: Bishal Danuwar",
-         10,
-         y + 6
-     );
 
-     doc.text(
-         "Phone: 9863238887",
-         10,
-         y + 12
-     );
+                    doc.setTextColor(
+                        0,
+                        120,
+                        0
+                    );
 
 
-     // ========================================================
-     // PRINCIPAL
-     // ========================================================
+                    statusText =
+                        "OK";
+                }
 
-     doc.setTextColor(
-         200,
-         0,
-         0
-     );
+            }
 
-     doc.setFont(
-         undefined,
-         "bold"
-     );
+            // USER ANSWER IS WRONG
+            else if (
+                userAns &&
+                userAns !==
+                q.correct
+            ) {
 
-     doc.text(
-         "Verified By:",
-         120,
-         y
-     );
+                // User's wrong answer
 
+                if (isUser) {
 
-     doc.setTextColor(
-         0,
-         0,
-         150
-     );
+                    doc.setFillColor(
+                        255,
+                        200,
+                        200
+                    );
 
-     doc.setFont(
-         undefined,
-         "normal"
-     );
 
-     doc.text(
-         "Principal: Kishor Adhikari",
-         120,
-         y + 6
-     );
+                    doc.rect(
+                        10,
+                        y - 4,
+                        180,
+                        6,
+                        "F"
+                    );
 
-     doc.text(
-         "Phone: 9851153746",
-         120,
-         y + 12
-     );
 
+                    doc.setTextColor(
+                        200,
+                        0,
+                        0
+                    );
 
-     // ========================================================
-     // SAVE PDF
-     // ========================================================
 
-     const safeName =
-         student.replace(
-             /\s+/g,
-             "_"
-         );
+                    statusText =
+                        "X";
+                }
 
 
-     doc.save(
-         `${safeName}_[${section}]_MCQ_Result.pdf`
-     );
- }
+                // Correct answer
+                else if (isCorrect) {
+
+                    doc.setFillColor(
+                        210,
+                        255,
+                        210
+                    );
+
+
+                    doc.rect(
+                        10,
+                        y - 4,
+                        180,
+                        6,
+                        "F"
+                    );
+
+
+                    doc.setTextColor(
+                        0,
+                        120,
+                        0
+                    );
+
+
+                    statusText =
+                        "OK";
+                }
+            }
+
+
+            // -------------------------------------------------
+            // OPTION TEXT
+            // -------------------------------------------------
+
+            const optionLabel =
+                labels[index] ||
+                "";
+
+
+            const optionFullText =
+                `${optionLabel} ${optText}`;
+
+
+            const optionLines =
+                doc.splitTextToSize(
+                    optionFullText,
+                    165
+                );
+
+
+            doc.text(
+                optionLines,
+                12,
+                y
+            );
+
+
+            // -------------------------------------------------
+            // RIGHT SIDE MARK
+            // -------------------------------------------------
+
+            if (
+                statusText !== ""
+            ) {
+
+                doc.setTextColor(
+
+                    statusText ===
+                    "OK" ?
+                    0 :
+                    200,
+
+                    statusText ===
+                    "OK" ?
+                    120 :
+                    0,
+
+                    0
+                );
+
+
+                doc.text(
+                    statusText,
+                    185,
+                    y
+                );
+            }
+
+
+            y +=
+                optionLines.length *
+                5 +
+                2;
+
+
+            // -------------------------------------------------
+            // OPTION IMAGE
+            // -------------------------------------------------
+
+            if (optImage) {
+
+                y =
+                    await addImageToPDF(
+                        doc,
+                        optImage,
+                        y,
+                        70,
+                        50
+                    );
+            }
+
+
+            y +=
+                3;
+        }
+
+
+        // Space after question
+
+        y +=
+            3;
+    }
+
+
+    // ========================================================
+    // FINAL SCORE
+    // ========================================================
+
+    let score =
+        0;
+
+
+    qs.forEach(
+        (q, i) => {
+
+            if (
+                ans[i] ===
+                q.correct
+            ) {
+
+                // 0.5 MARK FOR EACH CORRECT ANSWER
+                score +=
+                    0.5;
+            }
+        }
+    );
+
+
+    // ========================================================
+    // FULL MARKS
+    // ========================================================
+
+    const fullMarks =
+        qs.length * 0.5;
+
+
+    if (y > 250) {
+
+        doc.addPage();
+
+        y = 20;
+    }
+
+
+    y +=
+        8;
+
+
+    doc.setDrawColor(
+        0
+    );
+
+
+    doc.line(
+        10,
+        y,
+        200,
+        y
+    );
+
+
+    y +=
+        10;
+
+
+    doc.setFontSize(
+        12
+    );
+
+
+    doc.setTextColor(
+        0,
+        0,
+        120
+    );
+
+
+    // ========================================================
+    // 0.5 MARK SYSTEM
+    // ========================================================
+
+    doc.text(
+        `FINAL SCORE: ${score.toFixed(1)} / ${fullMarks.toFixed(1)}`,
+        10,
+        y
+    );
+
+
+    // ========================================================
+    // EXTRA SPACE
+    // ========================================================
+
+    y +=
+        25;
+
+
+    // ========================================================
+    // FOOTER PAGE CHECK
+    // ========================================================
+
+    if (y > 240) {
+
+        doc.addPage();
+
+        y = 20;
+    }
+
+
+    doc.setDrawColor(
+        0
+    );
+
+
+    doc.line(
+        10,
+        y,
+        200,
+        y
+    );
+
+
+    y +=
+        10;
+
+
+    doc.setFontSize(
+        10
+    );
+
+
+    // ========================================================
+    // TEACHER
+    // ========================================================
+
+    doc.setTextColor(
+        200,
+        0,
+        0
+    );
+
+
+    doc.setFont(
+        undefined,
+        "bold"
+    );
+
+
+    doc.text(
+        "Verified By:",
+        10,
+        y
+    );
+
+
+    doc.setTextColor(
+        0,
+        120,
+        0
+    );
+
+
+    doc.setFont(
+        undefined,
+        "normal"
+    );
+
+
+    doc.text(
+        "Teacher: Bishal Danuwar",
+        10,
+        y + 6
+    );
+
+
+    doc.text(
+        "Phone: 9863238887",
+        10,
+        y + 12
+    );
+
+
+    // ========================================================
+    // PRINCIPAL
+    // ========================================================
+
+    doc.setTextColor(
+        200,
+        0,
+        0
+    );
+
+
+    doc.setFont(
+        undefined,
+        "bold"
+    );
+
+
+    doc.text(
+        "Verified By:",
+        120,
+        y
+    );
+
+
+    doc.setTextColor(
+        0,
+        0,
+        150
+    );
+
+
+    doc.setFont(
+        undefined,
+        "normal"
+    );
+
+
+    doc.text(
+        "Principal: Kishor Adhikari",
+        120,
+        y + 6
+    );
+
+
+    doc.text(
+        "Phone: 9851153746",
+        120,
+        y + 12
+    );
+
+
+    // ========================================================
+    // SAVE PDF
+    // ========================================================
+
+    const safeName =
+        student.replace(
+            /\s+/g,
+            "_"
+        );
+
+
+    doc.save(
+        `${safeName}_[${section}]_MCQ_Result.pdf`
+    );
+}
