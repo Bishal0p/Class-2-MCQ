@@ -194,44 +194,95 @@
  let voiceAlertTriggered1Min = false;
  let examStartedVoiceTriggered = false;
 
- function initExam() {
 
+ function initExam() {
      if (!checkStart()) return;
 
-     selected = getRandom(allQuestions, 12);
+     selected = allQuestions;
+
      let qDiv = document.getElementById("questions");
-     let nav = document.getElementById("nav"); // sidebar
+     let nav = document.getElementById("nav");
 
      qDiv.innerHTML = "";
      nav.innerHTML = "";
 
      selected.forEach((q, i) => {
+         let questionBox = document.createElement("div");
+         questionBox.id = "q" + (i + 1);
+         questionBox.className = "q-box";
 
-         // 🔥 QUESTION BLOCK WITH ID
-         let html = `<div id="q${i + 1}" class="q-box">`;
-         html += `<p>${i + 1}. ${q.question}</p>`;
+         let questionText = document.createElement("p");
+         questionText.innerText = (i + 1) + ". " + q.question;
+         questionBox.appendChild(questionText);
 
-         q.options.forEach(opt => {
-             html += `
-      <label>
-        <input type="radio" name="q${i}" value="${opt}"
-        onchange="saveAns(${i},'${opt}')">
-        ${opt}
-      </label><br>`;
+         if (q.image) {
+             let img = document.createElement("img");
+             img.src = q.image;
+             img.style.maxWidth = "600px";
+             img.style.maxHeight = "350px";
+             img.style.display = "block";
+             img.style.margin = "15px auto";
+             questionBox.appendChild(img);
+         }
+
+         if (q.images) {
+             q.images.forEach(imagePath => {
+                 let img = document.createElement("img");
+                 img.src = imagePath;
+                 img.style.maxWidth = "600px";
+                 img.style.maxHeight = "350px";
+                 img.style.display = "block";
+                 img.style.margin = "15px auto";
+                 questionBox.appendChild(img);
+             });
+         }
+
+         q.options.forEach((opt, optionIndex) => {
+             let label = document.createElement("label");
+             label.style.display = "block";
+             label.style.margin = "12px 0";
+
+             let radio = document.createElement("input");
+             radio.type = "radio";
+             radio.name = "q" + i;
+
+             if (typeof opt === "string") {
+                 radio.value = opt;
+                 radio.onchange = () => saveAns(i, opt);
+                 label.appendChild(radio);
+                 label.appendChild(document.createTextNode(" " + opt));
+             } else {
+                 radio.value = opt.text;
+                 radio.onchange = () => saveAns(i, opt.text);
+                 label.appendChild(radio);
+
+                 if (opt.text) {
+                     label.appendChild(document.createTextNode(" " + opt.text));
+                 }
+
+                 if (opt.image) {
+                     let img = document.createElement("img");
+                     img.src = opt.image;
+                     img.style.maxWidth = "300px";
+                     img.style.maxHeight = "200px";
+                     img.style.display = "block";
+                     img.style.margin = "8px 0 8px 25px";
+                     label.appendChild(img);
+                 }
+             }
+
+             questionBox.appendChild(label);
          });
 
-         html += `</div>`;
-         qDiv.innerHTML += html;
+         qDiv.appendChild(questionBox);
 
-         // 🔥 CREATE NAV BUTTON
          let btn = document.createElement("button");
          btn.innerText = i + 1;
          btn.className = "q-btn";
 
          btn.onclick = () => {
-             document.getElementById("q" + (i + 1)).scrollIntoView({
-                 behavior: "smooth"
-             });
+             document.getElementById("q" + (i + 1))
+                 .scrollIntoView({ behavior: "smooth" });
          };
 
          nav.appendChild(btn);
@@ -1025,7 +1076,7 @@
  }
 
  // ---------------- RESULT TIMER ----------------
- let count = 300; // 5 minutes = 600 seconds
+ let count = 10; // 5 minutes = 600 seconds
  let timerInterval = null;
 
  function startResultTimer() {
@@ -1144,10 +1195,101 @@
  }
 
  // ---------------- PDF DOWNLOAD ----------------
- // ---------------- PDF DOWNLOAD ----------------
- function downloadPDF() {
+ // ---------------- PDF DOWNLOAD ----------------// ============================================================
+ // LOAD IMAGE FOR PDF
+ // ============================================================
+ function loadImageForPDF(src) {
+     return new Promise((resolve, reject) => {
+
+         const img = new Image();
+
+         img.onload = function() {
+             resolve(img);
+         };
+
+         img.onerror = function() {
+             console.error("Could not load image:", src);
+             reject(new Error("Image failed to load: " + src));
+         };
+
+         img.src = src;
+     });
+ }
+
+
+ // ============================================================
+ // ADD IMAGE TO PDF
+ // ============================================================
+ async function addImageToPDF(doc, imagePath, y, maxWidth = 80, maxHeight = 50) {
+
+     try {
+
+         const img = await loadImageForPDF(imagePath);
+
+         // Keep original image proportion
+         let width = img.width;
+         let height = img.height;
+
+         const ratio = Math.min(
+             maxWidth / width,
+             maxHeight / height
+         );
+
+         width = width * ratio;
+         height = height * ratio;
+
+         // Check if there is enough space
+         if (y + height > 275) {
+             doc.addPage();
+             y = 15;
+         }
+
+         // Center image
+         const x = (210 - width) / 2;
+
+         // Detect image format
+         let format = "JPEG";
+
+         if (imagePath.toLowerCase().endsWith(".png")) {
+             format = "PNG";
+         }
+
+         doc.addImage(
+             img,
+             format,
+             x,
+             y,
+             width,
+             height
+         );
+
+         return y + height + 5;
+
+     } catch (error) {
+
+         console.error(error);
+
+         // Write a small warning instead of breaking the PDF
+         doc.setTextColor(180, 0, 0);
+         doc.setFontSize(8);
+         doc.text(
+             "[Image could not be loaded: " + imagePath + "]",
+             10,
+             y
+         );
+
+         return y + 8;
+     }
+ }
+
+
+ // ============================================================
+ // DOWNLOAD PDF
+ // ============================================================
+ async function downloadPDF() {
 
      const { jsPDF } = window.jspdf || {};
+
      if (!jsPDF) {
          alert("PDF library missing!");
          return;
@@ -1155,173 +1297,726 @@
 
      const qs = JSON.parse(localStorage.getItem("questions")) || [];
      const ans = JSON.parse(localStorage.getItem("answers")) || {};
-     const student = localStorage.getItem("student") || "Unknown Student";
-     const section = localStorage.getItem("studentSection") || "Not Assigned"; // Get section from localStorage
+
+     const student =
+         localStorage.getItem("student") ||
+         "Unknown Student";
+
+     const section =
+         localStorage.getItem("studentSection") ||
+         "Not Assigned";
+
+     // ========================================================
+     // CREATE PDF
+     // ========================================================
 
      let doc = new jsPDF();
+
      let y = 15;
 
-     // ================= HEADER =================
+
+     // ========================================================
+     // HEADER
+     // ========================================================
+
      doc.setFillColor(15, 32, 39);
      doc.rect(0, 0, 210, 40, "F");
 
+
+     // SCHOOL LOGO
      try {
-         doc.addImage("images/schoolLogo.jpg", "PNG", 10, 6, 25, 25);
-     } catch (e) {}
+
+         const logo = await loadImageForPDF("images/schoolLogo.jpg");
+
+         doc.addImage(
+             logo,
+             "JPEG",
+             10,
+             6,
+             25,
+             25
+         );
+
+     } catch (e) {
+
+         console.log("Logo could not be loaded.");
+
+     }
+
 
      doc.setTextColor(255, 255, 255);
+
      doc.setFontSize(15);
-     doc.text("BRIGHT FUTURE SCHOOL", 45, 15);
+
+     doc.text(
+         "BRIGHT FUTURE SCHOOL",
+         45,
+         15
+     );
+
 
      doc.setFontSize(10);
-     doc.text("Satdobato, Lalitpur, Nepal", 45, 22);
+
+     doc.text(
+         "Satdobato, Lalitpur, Nepal",
+         45,
+         22
+     );
+
 
      doc.setFontSize(12);
-     doc.text("MCQ Examination Result Report", 45, 32);
+
+     doc.text(
+         "MCQ Examination Result Report",
+         45,
+         32
+     );
+
 
      y = 50;
 
-     // ================= STUDENT INFO WITH SECTION =================
+
+     // ========================================================
+     // STUDENT INFORMATION
+     // ========================================================
+
      doc.setTextColor(200, 0, 0);
+
      doc.setFontSize(12);
-     doc.text(`Student: ${student}`, 10, y);
+
+     doc.text(
+         `Student: ${student}`,
+         10,
+         y
+     );
+
      y += 7;
 
+
      doc.setTextColor(0, 0, 0);
+
      doc.setFontSize(10);
-     doc.text(`Class: 2`, 10, y);
+
+     doc.text(
+         `Class: 2`,
+         10,
+         y
+     );
+
      y += 5;
-     doc.text(`Section: ${section}`, 10, y); // SECTION ADDED HERE
+
+
+     doc.text(
+         `Section: ${section}`,
+         10,
+         y
+     );
+
      y += 5;
-     doc.text(`Exam Type: MCQ`, 10, y);
+
+
+     doc.text(
+         `Exam Type: MCQ`,
+         10,
+         y
+     );
+
      y += 5;
-     doc.text(`Date: ${new Date().toLocaleString()}`, 10, y);
+
+
+     doc.text(
+         `Date: ${new Date().toLocaleString()}`,
+         10,
+         y
+     );
+
      y += 8;
 
-     doc.line(10, y, 200, y);
+
+     doc.line(
+         10,
+         y,
+         200,
+         y
+     );
+
      y += 8;
 
-     // ================= QUESTIONS =================
-     const labels = ["a)", "b)", "c)", "d)"];
 
-     qs.forEach((q, i) => {
+     // ========================================================
+     // QUESTION LABELS
+     // ========================================================
+
+     const labels = [
+         "a)",
+         "b)",
+         "c)",
+         "d)"
+     ];
+
+
+     // ========================================================
+     // QUESTIONS
+     // ========================================================
+
+     for (let i = 0; i < qs.length; i++) {
+
+         const q = qs[i];
+
+
+         // ----------------------------------------------------
+         // PAGE CHECK
+         // ----------------------------------------------------
 
          if (y > 250) {
+
              doc.addPage();
+
              y = 15;
          }
 
+
+         // ----------------------------------------------------
+         // QUESTION TEXT
+         // ----------------------------------------------------
+
          doc.setTextColor(0, 0, 0);
-         doc.text(`Q${i + 1}. ${q.question}`, 10, y);
-         y += 6;
+
+         doc.setFontSize(10);
+
+         const questionText =
+             `Q${i + 1}. ${q.question}`;
+
+
+         // Split long questions into multiple lines
+         const questionLines =
+             doc.splitTextToSize(
+                 questionText,
+                 185
+             );
+
+
+         doc.text(
+             questionLines,
+             10,
+             y
+         );
+
+
+         y +=
+             questionLines.length * 5 +
+             3;
+
+
+         // ----------------------------------------------------
+         // QUESTION IMAGE
+         // ----------------------------------------------------
+
+         if (q.image) {
+
+             y = await addImageToPDF(
+                 doc,
+                 q.image,
+                 y,
+                 100,
+                 70
+             );
+
+         }
+
+
+         // ----------------------------------------------------
+         // MULTIPLE QUESTION IMAGES
+         // ----------------------------------------------------
+
+         if (
+             q.images &&
+             Array.isArray(q.images)
+         ) {
+
+             for (
+                 const imagePath of q.images
+             ) {
+
+                 y = await addImageToPDF(
+                     doc,
+                     imagePath,
+                     y,
+                     100,
+                     70
+                 );
+
+             }
+
+         }
+
+
+         // ----------------------------------------------------
+         // USER ANSWER
+         // ----------------------------------------------------
 
          const userAns = ans[i];
 
-         q.options.forEach((opt, index) => {
 
-             if (y > 250) {
+         // ----------------------------------------------------
+         // OPTIONS
+         // ----------------------------------------------------
+
+         for (
+             let index = 0; index < q.options.length; index++
+         ) {
+
+             let opt = q.options[index];
+
+
+             // =================================================
+             // SUPPORT BOTH:
+             //
+             // "Arial"
+             //
+             // AND:
+             //
+             // {
+             //     text: "Arial",
+             //     image: "quiz_images/image01.jpeg"
+             // }
+             // =================================================
+
+             let optText = "";
+
+             let optImage = null;
+
+
+             if (
+                 typeof opt === "string"
+             ) {
+
+                 optText = opt;
+
+             } else if (
+                 opt &&
+                 typeof opt === "object"
+             ) {
+
+                 optText = opt.text || "";
+
+                 optImage = opt.image || null;
+             }
+
+
+             // -------------------------------------------------
+             // PAGE CHECK
+             // -------------------------------------------------
+
+             if (y > 260) {
+
                  doc.addPage();
+
                  y = 15;
              }
 
-             let isCorrect = opt === q.correct;
-             let isUser = opt === userAns;
 
-             doc.setTextColor(0, 0, 0);
+             // -------------------------------------------------
+             // CORRECT / USER ANSWER
+             // -------------------------------------------------
+
+             let isCorrect =
+                 optText === q.correct;
+
+             let isUser =
+                 optText === userAns;
+
 
              let statusText = "";
 
-             // ================= LOGIC =================
-             if (userAns === q.correct) {
+
+             // -------------------------------------------------
+             // ANSWER COLORS
+             // -------------------------------------------------
+
+             doc.setTextColor(
+                 0,
+                 0,
+                 0
+             );
+
+
+             // USER ANSWER IS CORRECT
+             if (
+                 userAns === q.correct
+             ) {
 
                  if (isCorrect) {
-                     doc.setFillColor(210, 255, 210);
-                     doc.rect(10, y - 4, 180, 6, "F");
-                     doc.setTextColor(0, 120, 0);
+
+                     doc.setFillColor(
+                         210,
+                         255,
+                         210
+                     );
+
+                     doc.rect(
+                         10,
+                         y - 4,
+                         180,
+                         6,
+                         "F"
+                     );
+
+                     doc.setTextColor(
+                         0,
+                         120,
+                         0
+                     );
+
                      statusText = "OK";
                  }
 
-             } else if (userAns && userAns !== q.correct) {
+             }
 
+             // USER ANSWER IS WRONG
+             else if (
+                 userAns &&
+                 userAns !== q.correct
+             ) {
+
+                 // User's wrong answer
                  if (isUser) {
-                     doc.setFillColor(255, 200, 200);
-                     doc.rect(10, y - 4, 180, 6, "F");
-                     doc.setTextColor(200, 0, 0);
+
+                     doc.setFillColor(
+                         255,
+                         200,
+                         200
+                     );
+
+                     doc.rect(
+                         10,
+                         y - 4,
+                         180,
+                         6,
+                         "F"
+                     );
+
+                     doc.setTextColor(
+                         200,
+                         0,
+                         0
+                     );
+
                      statusText = "X";
-                 } else if (isCorrect) {
-                     doc.setFillColor(210, 255, 210);
-                     doc.rect(10, y - 4, 180, 6, "F");
-                     doc.setTextColor(0, 120, 0);
+                 }
+
+
+                 // Correct answer
+                 else if (isCorrect) {
+
+                     doc.setFillColor(
+                         210,
+                         255,
+                         210
+                     );
+
+                     doc.rect(
+                         10,
+                         y - 4,
+                         180,
+                         6,
+                         "F"
+                     );
+
+                     doc.setTextColor(
+                         0,
+                         120,
+                         0
+                     );
+
                      statusText = "OK";
                  }
              }
 
-             // ================= TEXT =================
-             doc.text(`${labels[index]} ${opt}`, 12, y);
 
-             // ================= RIGHT SIDE MARK =================
+             // -------------------------------------------------
+             // OPTION TEXT
+             // -------------------------------------------------
+
+             const optionLabel =
+                 labels[index] || "";
+
+
+             const optionFullText =
+                 `${optionLabel} ${optText}`;
+
+
+             const optionLines =
+                 doc.splitTextToSize(
+                     optionFullText,
+                     165
+                 );
+
+
+             doc.text(
+                 optionLines,
+                 12,
+                 y
+             );
+
+
+             // -------------------------------------------------
+             // RIGHT SIDE MARK
+             // -------------------------------------------------
+
              if (statusText !== "") {
-                 doc.setTextColor(statusText === "OK" ? 0 : 200, statusText === "OK" ? 120 : 0, 0);
-                 doc.text(statusText, 185, y); // right side mark
+
+                 doc.setTextColor(
+                     statusText === "OK" ?
+                     0 :
+                     200,
+
+                     statusText === "OK" ?
+                     120 :
+                     0,
+
+                     0
+                 );
+
+                 doc.text(
+                     statusText,
+                     185,
+                     y
+                 );
              }
 
-             y += 6;
-         });
 
+             y +=
+                 optionLines.length * 5 +
+                 2;
+
+
+             // -------------------------------------------------
+             // OPTION IMAGE
+             // -------------------------------------------------
+
+             if (optImage) {
+
+                 y = await addImageToPDF(
+                     doc,
+                     optImage,
+                     y,
+                     70,
+                     50
+                 );
+             }
+
+
+             y += 3;
+         }
+
+
+         // Space after question
          y += 3;
-     });
+     }
 
-     // ================= FINAL SCORE =================
-     y += 8;
+
+     // ========================================================
+     // FINAL SCORE
+     // ========================================================
 
      let score = 0;
-     qs.forEach((q, i) => {
-         if (ans[i] === q.correct) score += 1;
-     });
 
-     doc.setDrawColor(0);
-     doc.line(10, y, 200, y);
-     y += 10;
 
-     doc.setFontSize(12);
-     doc.setTextColor(0, 0, 120);
-     doc.text(`FINAL SCORE: ${score} / 12`, 10, y);
-     // 🔥 EXTRA SPACE BEFORE VERIFICATION SECTION
-     y += 25;
+     qs.forEach(
+         (q, i) => {
 
-     // ================= FOOTER =================
+             if (
+                 ans[i] === q.correct
+             ) {
 
-     if (y > 240) {
+                 score += 1;
+             }
+         }
+     );
+
+
+     if (y > 250) {
+
          doc.addPage();
+
          y = 20;
      }
 
+
+     y += 8;
+
+
      doc.setDrawColor(0);
-     doc.line(10, y, 200, y);
+
+     doc.line(
+         10,
+         y,
+         200,
+         y
+     );
+
+
      y += 10;
+
+
+     doc.setFontSize(12);
+
+     doc.setTextColor(
+         0,
+         0,
+         120
+     );
+
+
+     // IMPORTANT:
+     // qs.length instead of /12
+     doc.text(
+         `FINAL SCORE: ${score} / ${qs.length}`,
+         10,
+         y
+     );
+
+
+     // ========================================================
+     // EXTRA SPACE
+     // ========================================================
+
+     y += 25;
+
+
+     // ========================================================
+     // FOOTER PAGE CHECK
+     // ========================================================
+
+     if (y > 240) {
+
+         doc.addPage();
+
+         y = 20;
+     }
+
+
+     doc.setDrawColor(0);
+
+     doc.line(
+         10,
+         y,
+         200,
+         y
+     );
+
+
+     y += 10;
+
 
      doc.setFontSize(10);
 
-     // ================= LEFT SIDE (TEACHER) =================
-     doc.setTextColor(200, 0, 0);
-     doc.setFont(undefined, "bold");
-     doc.text("Verified By:", 10, y);
 
-     doc.setTextColor(0, 120, 0);
-     doc.setFont(undefined, "normal");
-     doc.text("Teacher: Bishal Danuwar", 10, y + 6);
-     doc.text("Phone: 9863238887", 10, y + 12);
+     // ========================================================
+     // TEACHER
+     // ========================================================
 
-     // ================= RIGHT SIDE (PRINCIPAL) =================
-     doc.setTextColor(200, 0, 0);
-     doc.setFont(undefined, "bold");
-     doc.text("Verified By:", 120, y);
+     doc.setTextColor(
+         200,
+         0,
+         0
+     );
 
-     doc.setTextColor(0, 0, 150);
-     doc.setFont(undefined, "normal");
-     doc.text("Principal: Kishor Adhikari", 120, y + 6);
-     doc.text("Phone: 9851153746", 120, y + 12);
+     doc.setFont(
+         undefined,
+         "bold"
+     );
 
-     const safeName = student.replace(/\s+/g, "_");
-     doc.save(`${safeName}_[${section}]_MCQ_Result.pdf`); // Section added to filename
+     doc.text(
+         "Verified By:",
+         10,
+         y
+     );
+
+
+     doc.setTextColor(
+         0,
+         120,
+         0
+     );
+
+     doc.setFont(
+         undefined,
+         "normal"
+     );
+
+     doc.text(
+         "Teacher: Bishal Danuwar",
+         10,
+         y + 6
+     );
+
+     doc.text(
+         "Phone: 9863238887",
+         10,
+         y + 12
+     );
+
+
+     // ========================================================
+     // PRINCIPAL
+     // ========================================================
+
+     doc.setTextColor(
+         200,
+         0,
+         0
+     );
+
+     doc.setFont(
+         undefined,
+         "bold"
+     );
+
+     doc.text(
+         "Verified By:",
+         120,
+         y
+     );
+
+
+     doc.setTextColor(
+         0,
+         0,
+         150
+     );
+
+     doc.setFont(
+         undefined,
+         "normal"
+     );
+
+     doc.text(
+         "Principal: Kishor Adhikari",
+         120,
+         y + 6
+     );
+
+     doc.text(
+         "Phone: 9851153746",
+         120,
+         y + 12
+     );
+
+
+     // ========================================================
+     // SAVE PDF
+     // ========================================================
+
+     const safeName =
+         student.replace(
+             /\s+/g,
+             "_"
+         );
+
+
+     doc.save(
+         `${safeName}_[${section}]_MCQ_Result.pdf`
+     );
  }
